@@ -1,0 +1,105 @@
+Ariana Mihandoost
+
+Log for PHZ 3150, Spring 2022
+
+*****IN: Tues Jan 11 13:52:40 EST 2022
+
+Made a directory for the class here:
+
+C:\Users\starr\Desktop\classes\phz3150
+
+Opened Notepad, started this log, saved as:
+
+C:\Users\starr\Desktop\classes\phz3150\0-phz3150-arianamihandoost.txt
+
+Made a directory for handins here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin
+
+Made a directory for homework 1 here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin\hw1_arianamihandoost
+
+Copied and pasted hw1-survey.txt from webcourses:
+
+UCF Physics PHZ 3150: Introduction to Numerical Computing
+
+           Name: Ariana Mihandoost
+          Email: ari.mi@knights.ucf.edu
+	  Phone: (407)782-8302
+          Major: Photonics/Optics
+           Year: First year
+             ID: 5016314
+
+How did you hear about this course?
+
+   The photonics flowchart listed this course as an alternative to engineering analysis.
+
+Do you have a laptop you can bring to class, install software on, etc.?
+
+   Yes.
+
+What operating system and version does it run?
+
+   Windows 10
+
+How much free disk space does it have?
+
+   858 Gb
+
+What operating systems are you comfortable working in?
+
+   Windows.
+
+What computer classes have you taken, including high school,
+extracurricular, etc.?
+
+   I have taken Concepts in Computer Science which went over the basics of Python.
+
+Have you ever programmed a computer?
+
+   Yes.
+
+   In what language(s)? 
+      
+      Python.
+
+   Summarize your experience:
+      
+      It was mostly easy to grasp, but once we finished learning loops and began to dive into the more complicated aspects of lists/arrays I began to find it more difficult and struggled more.
+
+Have you taken statistics or probability?
+	
+   No.
+
+Why are you taking this course?
+
+   I believe that it is a valuable skill to be proficient in at least one coding language, and Python seems to be the easiest to grasp.
+
+Are there particular topics you hope to learn?
+
+   I would just like to learn how to speed up my work flow.
+
+If you have worked with scientific data or modeling before, briefly
+describe your experience:
+
+   I have not worked with scientific data or modeling before.
+
+Have you ever been involved with a science club or similar?  If so,
+describe:
+
+   I have not been involved with a science club.
+
+Made a new directory called books here:
+
+C:\Users\starr\Desktop\classes\books
+
+Went here:
+
+https://www.greenteapress.com/thinkpython/thinkpython.pdf
+
+Clicked the printer icon and saved as PDF here:
+
+C:\Users\starr\Desktop\classes\books\thinkpython.pdf
+
+*****OUT: Tues Jan 11 14:32:59

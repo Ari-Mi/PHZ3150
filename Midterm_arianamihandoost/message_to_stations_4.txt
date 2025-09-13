@@ -1,0 +1,20 @@
+############ Refueling Information ##############
+############
+
+########## Starting trip from Mars to Ceres on date 3 #########
+######### Will refuel on date 3 + 27.08 days at location 0.6500 AU
+
+######### Will refuel on date 3 + 54.17 days at location 1.3000 AU
+
+######### Will refuel on date 3 + 81.25 days at location 1.9500 AU
+
+######### Will refuel on date 3 + 108.33 days at location 2.6000 AU
+
+######### Will refuel on date 3 + 135.42 days at location 3.2500 AU
+
+######### Will refuel on date 3 + 162.50 days at location 3.9000 AU
+
+######### Will refuel on date 3 + 189.58 days at location 4.5500 AU
+
+######### Will refuel on date 3 + 216.67 days at location 5.2000 AU
+

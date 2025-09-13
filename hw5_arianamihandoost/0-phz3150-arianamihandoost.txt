@@ -1,0 +1,906 @@
+Ariana Mihandoost
+
+Log for PHZ 3150, Spring 2022
+
+*****IN: Tues Jan 11 13:52:40 EST 2022
+
+Made a directory for the class here:
+
+C:\Users\starr\Desktop\classes\phz3150
+
+Opened Notepad, started this log, saved as:
+
+C:\Users\starr\Desktop\classes\phz3150\0-phz3150-arianamihandoost.txt
+
+Made a directory for handins here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin
+
+Made a directory for homework 1 here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin\hw1_arianamihandoost
+
+Copied and pasted hw1-survey.txt from webcourses:
+
+UCF Physics PHZ 3150: Introduction to Numerical Computing
+
+           Name: Ariana Mihandoost
+          Email: ari.mi@knights.ucf.edu
+	  Phone: (407)782-8302
+          Major: Photonics/Optics
+           Year: First year
+             ID: 5016314
+
+How did you hear about this course?
+
+   The photonics flowchart listed this course as an alternative to engineering analysis.
+
+Do you have a laptop you can bring to class, install software on, etc.?
+
+   Yes.
+
+What operating system and version does it run?
+
+   Windows 10
+
+How much free disk space does it have?
+
+   858 Gb
+
+What operating systems are you comfortable working in?
+
+   Windows.
+
+What computer classes have you taken, including high school,
+extracurricular, etc.?
+
+   I have taken Concepts in Computer Science which went over the basics of Python.
+
+Have you ever programmed a computer?
+
+   Yes.
+
+   In what language(s)? 
+      
+      Python.
+
+   Summarize your experience:
+      
+      It was mostly easy to grasp, but once we finished learning loops and began to dive into the more complicated aspects of lists/arrays I began to find it more difficult and struggled more.
+
+Have you taken statistics or probability?
+	
+   No.
+
+Why are you taking this course?
+
+   I believe that it is a valuable skill to be proficient in at least one coding language, and Python seems to be the easiest to grasp.
+
+Are there particular topics you hope to learn?
+
+   I would just like to learn how to speed up my work flow.
+
+If you have worked with scientific data or modeling before, briefly
+describe your experience:
+
+   I have not worked with scientific data or modeling before.
+
+Have you ever been involved with a science club or similar?  If so,
+describe:
+
+   I have not been involved with a science club.
+
+Made a new directory called books here:
+
+C:\Users\starr\Desktop\classes\books
+
+Went here:
+
+https://www.greenteapress.com/thinkpython/thinkpython.pdf
+
+Clicked the printer icon and saved as PDF here:
+
+C:\Users\starr\Desktop\classes\books\thinkpython.pdf
+
+*****OUT: Tues Jan 11 14:32:59
+
+*****IN: Wed Jan 19 12:52:50 EST 2022
+
+Made a new directory for homework 2 here:
+
+C:\Users\starr\Desktop\classes\phz3150\homework\homework2_arianamihandoost
+
+Problem 1a:
+
+I went to https://webcourses.ucf.edu/courses/1400233/files/folder/Handouts/Installation%20instructions to find the installation instructions.
+Based off the instructions, I went to https://conda.io/miniconda.html to download python vers. 3.7 with the 64-bit windows installer.
+Then, I opened the miniconda command prompt and started a python session by entering "python".
+I updated miniconda packages with the command "conda update --all".
+I installed the additional requested packages with the command "conda install numpy scipy ipython matplotlib".
+I then entered the command "conda install jupyter" to be able to run jupyter.
+I opened jupyter notebook and took a screenshot by pressing Fn+PrtSc
+I saved the screenshot to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_parta.png
+Next, I opened another miniconda command prompt and entered "jupyter --vers" to find the python version I was running.
+I took a screenshot using Fn+PrtSc and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_partapython
+
+Problem 1b:
+
+I went to https://git-scm.com/download/win and downloaded the 64-bit Git for Windows setup. I set the install path as C:\Program Files\Git
+I also went to https://desktop.github.com/ to download the github desktop app. I synced it with the classroom phz3150_classroom_structure by first selectingmy school email (ari.mi@knights.ucf.net) 
+and then clicking clone repository and pasting the url of the class repository, which was https://github.com/phz3150/phz3150_classroom_structure-ari-mi2002
+I took a screenshot using Fn+PrtSc and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_partbgithub.png
+
+I then realized that I named the screenshot wrong, so I renamed it as C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1b_screenshot1.png
+
+*****OUT: Wed Jan 19 14:30:13 EST 2022
+
+*****IN: Wed Jan 19 14:58:41 EST 2022
+
+I realized that for Problem 1a, I took a screenshot of the wrong screen when trying to show my python version. I took a new screenshot of my jupyter notebook and saved it here:
+C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1a_screenshot2
+
+I also went back and fixed the naming convention for my first screenshot, which was of the home page of the jupyter notebook. I saved it here:
+C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1a_screenshot1.png
+
+*****OUT: Wed Jan 19 15:17:13 EST 2022 
+
+*****IN: Wed Jan 19 15:34:08 EST 2022 
+
+Problem 2:
+
+An English sentence that has the correct syntax but incorrect tokens:
+Today$ I walked my dog%
+
+An English sentence that has incorrect syntax but correct tokens:
+walked, I Today dog my.
+
+The main feature of natural languages that prevents their use as programming languages is the fact that natural languages are ambiguous, redundant, and not literal.
+Ambiguity prevents natural languages from being programming languages because a sentence in a natural language can derive meaning from context clues and other non-verbal cues that make the meaning vary based on the instance in which its being said.
+Natural languages are redundant as a result of their ambiguity, meaning that certain points can be repeated in a way that would be unnecessary when programming.
+Natural languages are also not always literal, given that many phrases have double meanings such as idioms and metaphors. If you were to try to use an idiom in programming, the computer may not produce the results that were actually desired, since it can't understand the true meaning of the code.
+
+Problem 3:
+
+I went to the classroom files on Canvas, to HW1, and downloaded the hw1-survey.txt.
+I dragged this file into the location C:\Users\starr\Desktop\classes\phz3150\gitclassroomassignmentrepository\phz3150_classroom_structure-ari-mi2002\HW\HW1\hw1-survey.txt
+Then I went to the GitHub desktop app, viewed my changes, and committed the change to main.
+I then took a new screenshot of this, and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob3_screenshot1.png
+
+*****OUT: Wed Jan 19 16:21:06 EST 2022
+
+*****IN:  Wed Jan 19 20:49:45 EST 2022
+
+I pushed the changes to origin, and went to the classroom directory in a browser and took a screenshot of the changes that were made.
+I saved it here: C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob3_screenshot2.png
+I then completed the hello world GitHub tutorial at https://guides.github.com/activities/hello-world/
+
+*****OUT: Wed Jan 19 21:50:00 EST 2022
+
+*****IN: Sun Jan 23 15:02:32 EST 2022
+
+Start HW 3:
+
+Problem 1:
+I right clicked to make a new folder titled hw3_arianamihandoost under my handin folder at this location:
+C:\Users\starr\Desktop\classes\phz3150\handin\hw3_arianamihandoost
+
+Problem 2:
+I got confused and needed help.
+
+*****OUT: Sun Jan 23 15:18:13 EST 2022
+
+*****IN: Mon Jan 24 14:38:02 EST 2022
+
+HW 3:
+
+Problem 1:
+I right clicked to make a new folder titled hw3_arianamihandoost under my handin folder at this location:
+C:\Users\starr\Desktop\classes\phz3150\handin\hw3_arianamihandoost
+
+Problem 2a: 
+I created the myLocalPhzFolder within my local phz 3150 folder by going onto the GitHub desktop app.
+I selected File, new repository, and named my repository myLocalPhzFolder. I chose the local path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then published my repository under my personal GitHub account.
+
+Problem 2bi:
+I put my course log under revision control by copying my course log into myLocalPhzFolder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\0-phz3150-arianamihandoost.txt
+I also copied all of the folders from my phz3150 folder at C:\Users\starr\Desktop\classes\phz3150 into myLocalPhzFolder. I did so by highlighting all of my folders, copying them, and pasting them into myLocalPhzFolder.
+I then committed my changes (for adding the folders) to main by writing this message: added all my phz3150 files to myLocalPhzFolder.
+I committed the change of adding my course log by writing this message: added course log to myLocalPhzFolder.
+I pushed the changes to origin. I made sure there is a backup on GitHub by going to my GitHub browser and checking that all of my files are there under the myLocalPhzFolder repository.
+
+Problem 2bii:
+I used Firefox to navigate to my personal GitHub repository. I went to ari-mi2002/myLocalPhzFolder repository and took a screenshot using Fn+PrtSc.
+The screenshot shows that all of my folders of the phz3150 folder as well as my course log.
+I saved the screenshot to this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2bii_screenshot1.png
+
+Problem 2c:
+I put the folder test-git under revision control by following these steps:
+I went to the GitHub desktop app, clicked File, then clicked New Repository. I named the repository test-git and set the local path as C:\Users\starr\Desktop\classes\phz3150. I then clicked Create Repository.
+
+Problem 2d:
+I copied the blank hw1-survey.txt file from this path: C:\Users\starr\Desktop\classes\phz3150\gitclassroomassignmentrepository\phz3150_classroom_structure-ari-mi2002\HW\HW1
+I then pasted it into the test-git folder at this path: C:\Users\starr\Desktop\classes\phz3150\test-git\hw1-survey.txt
+I wrote the commit comment: added hw1-survey.txt and committed the changes to main. 
+I took a screenshot of the changes before being committed on my GitHub desktop app by pressing Fn+PrtSc, and saved it at this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2d_screenshot1.png
+I then went back to my test-git folder and deleted the hw1-survey.txt file from the folder.
+I went back onto the GitHub desktop app and wrote the commit comment: Deleted hw1-survey.txt
+I took a screenshot of the changes before being committed on my GitHub desktop app by pressing Fn+PrtSc, and saved it at this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2d_screenshot2.png
+
+Problem 2e:
+I took a screenshot of the commit history for my log on my GitHub desktop app by pressing Fn+PrtSc, and saved it at this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2e_screenshot1.png
+
+Problem 3:
+I started jupyter notebook by opening miniconda through the start menu and typing the prompt "jupyter notebook".
+I went to my hw3_arianamihandoost folder under Desktop/classes/phz3150/myLocalPhzFolder/homeworkhw3_arianamihandoost
+I clicked new and made a new python 3 notebook. I changed the name to hw3_arianamihandoost_test_notebook.
+I changed the cell from a code cell to a markdown cell wrote a description on the first line like this : This is my practice notebook.
+I defined these variables as follows:
+x = 10
+y = 100
+z = x*y
+w = y-x
+print(z, w)
+I made a variable named min = 3.
+min is not a good name to use for a variable because it is also the name of a function, as in it takes the minimum of things.
+I also explained this in my jupiter notebook.
+I then defined and printed these variables as follows:
+q = 1
+print(q)
+q = q + 1
+print(q)
+print(q*10)
+
+Problem 4:
+Currently all of my work for homework 3 is located in myLocalPhzFolder at: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost
+In order to turn in this assignment, I will right click the hw3_arianamihandoost folder and send to a zip file to be able to turn it in.
+I will then copy the unzipped files into my HW3 folder within the classroom structure repository at C:\Users\starr\Desktop\classes\phz3150\gitclassroomassignmentrepository\phz3150_classroom_structure-ari-mi2002\HW\HW3
+I will also copy the unzipped file into my homework folder at C:\Users\starr\Desktop\classes\phz3150\homework\hw3_arianamihandoost
+I will a
+lso copy the zipped file into my handins folder at C:\Users\starr\Desktop\classes\phz3150\handin
+I will make sure to copy the finalized version of this log into myLocalPhzFolder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder
+I will then commit those changes and push to origin.
+
+*****OUT: Mon Jan 24 16:37:29 EST 2022
+
+*****IN: Mon Jan 31 14:54:44 EST 2022
+
+Homework 4
+
+Problem 1:
+I opened file explorer and navigated to my local PHZ repository at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then opened my handin folder and right clicked to make a new folder titled hw4_arianamihandoost to put my finished zip file in.
+I also made a folder titled hw4_arianamihandoost under my homework folder to put all the different components of this assignment in before zipping them.
+I opened jupyter notebook by opening Anaconda Prompt through the windows search bar, and typing jupyter notebook. 
+On jupyter notebook, I navigated to Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost and created a new Python 3 notebook titled hw4_arianamihandoost.
+I wrote my name, assignment number, and the date at the top of the notebook as comments.
+
+Problem 2:
+I inserted a cell below my name, assignment, and date and changed it to a markdown cell. I then copied problem 1's instructions from the HW4 file on canvas, and copied the mass and acceleration pairs.
+I inserted a code cell underneath that and wrote print("Problem 2"). To calculate F for the mass an acceleration pairs, I did the following:
+print("F1 =", 10*5)
+print("F2 =", 15*10)
+print("F3 =", 20*5)
+print("F4 =", 40*3)
+Where the answers are as follows: 
+F1 = 50
+F2 = 150
+F3 = 100
+F4 = 120
+I didn't want to make problem 2 look cluttered, and since there were sort of 2 parts to the problem, I copied the second half of the instructions in a new markdown cell underneath the mass and acceleration pair answers.
+I inserted a code cell under that, and started off with print("Problem 2 continued").
+I wrote my function as follows: 
+def force_to_acceleration(m,F):
+    """This function calculates the acceleration of a body of mass m[kg] when a force F[N] is applied on it
+    Input: m[kg], F[N]
+    Output: a[m/s^2]"""
+    a = F/m
+    return a
+I wrote comments showing where I was writing the function and where I was calling it to calculate outputs.
+I calculated the outputs through these 3 lines:
+print("The acceleration of a body of mass 150kg when a force of 100N is acting on it is", force_to_acceleration(150,100), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 22N is acting on it is", force_to_acceleration(150,22), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 450N is acting on it is", force_to_acceleration(150,450), "m/s^2.")
+And the answers were as follows: 
+The acceleration of a body of mass 150kg when a force of 100N is acting on it is 0.6666666666666666 m/s^2.
+The acceleration of a body of mass 150kg when a force of 22N is acting on it is 0.14666666666666667 m/s^2.
+The acceleration of a body of mass 150kg when a force of 450N is acting on it is 3.0 m/s^2.
+
+Problem 3:
+I inserted a markdown cell and copied the instructions of problem 3 into it.
+I then created a seperate jupyter notebook file under the same file location, named hw4_arianamihandoost_functions.py
+I wrote the function as follows:
+def acceleration(u1,u2,t1,t2):
+    """This function takes the different speeds[m/s] (u1,u2) of a body at times[s] t1 and t2 and calculates the acceleration[m/s^2] of the body.
+    Input: u1[m/s], u2[m/s], t1[s], t2[s]
+    Output: a[m/s^2]"""
+    a = (u2-u1)/(t2-t1)
+    return a
+I went back to my notebook titled hw4_arianamihandoost and imported this function by writing:
+from hw4_arianamihandoost_functions import acceleration
+I then calculated all the outputs by writing these lines of code:
+print("Acceleration when given the speeds and times:")
+print("Acceleration 1:", acceleration(10,13,0,2), "m/s^2.")
+print("Acceleration 2:", acceleration(15,30,10,14), "m/s^2.")
+print("Acceleration 3:", acceleration(32,36,14,16), "m/s^2.")
+print("Acceleration 4:", acceleration(42,20,28,32), "m/s^2.")
+print("Acceleration 5:", acceleration(20,22,0,10), "m/s^2.")
+And the answers were as follows: 
+Acceleration when given the speeds and times:
+Acceleration 1: 1.5 m/s^2.
+Acceleration 2: 3.75 m/s^2.
+Acceleration 3: 2.0 m/s^2.
+Acceleration 4: -5.5 m/s^2.
+Acceleration 5: 0.2 m/s^2.
+I checked my answers by plugging them into a calculator and making sure the answers matched.
+2 test cases I could use to verify the code works as it should are:
+1) Looking at the first row, subtracting 10 from 13 (u2-u1) and dividing the answer by 2 minus 0 (t2-t1), to get 1.5.
+2) Looking at the fifth row, subtracting 20 from 22 (u2-u1) and dividing the answer by 10 minus 0 (t2-t1), to get 0.2.
+
+Problem 4:
+I inserted a new markdown cell and copied the instructions from problem 4 into it.
+I inserted a code cell below that and began with print("Problem 4").
+To create a list velocity with numbers starting from 0 to 100 with a step of 10, I wrote:
+velocity = list(range(0,100,10))
+print(velocity)
+To create a list time with numbers from 0 to 1000 with a step of 100, I wrote:
+time = list(range(0,1000,100))
+print(time)
+To print the 3rd up to and including the 5th element, and the 8th velocity element, I wrote:
+print(time[2:5], velocity[7])
+To get the 8th velocity element, I used the number 7. Since python starts counting from 0, the 7th index number corresponds to the 8th element.
+I couldn't understand the instructions at this point, and needed help. I committed all of my changes in myLocalPhzFolder and pushed to origin.
+
+*****OUT: Mon Jan 31 17:14:58 EST 2022
+
+*****IN: Tues Feb 1 17:29:16 EST 2022
+
+Homework 4
+
+Problem 1:
+I opened file explorer and navigated to my local PHZ repository at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then opened my handin folder and right clicked to make a new folder titled hw4_arianamihandoost to put my finished zip file in.
+I also made a folder titled hw4_arianamihandoost under my homework folder to put all the different components of this assignment in before zipping them.
+I opened jupyter notebook by opening Anaconda Prompt through the windows search bar, and typing jupyter notebook. 
+On jupyter notebook, I navigated to Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost and created a new Python 3 notebook titled hw4_arianamihandoost.
+I wrote my name, assignment number, and the date at the top of the notebook as comments.
+
+Problem 2:
+I inserted a cell below my name, assignment, and date and changed it to a markdown cell. I then copied problem 1's instructions from the HW4 file on canvas, and copied the mass and acceleration pairs.
+I inserted a code cell underneath that and wrote print("Problem 2"). To calculate F for the mass an acceleration pairs, I did the following:
+print("F1 =", 10*5)
+print("F2 =", 15*10)
+print("F3 =", 20*5)
+print("F4 =", 40*3)
+Where the answers are as follows: 
+F1 = 50
+F2 = 150
+F3 = 100
+F4 = 120
+I didn't want to make problem 2 look cluttered, and since there were sort of 2 parts to the problem, I copied the second half of the instructions in a new markdown cell underneath the mass and acceleration pair answers.
+I inserted a code cell under that, and started off with print("Problem 2 continued").
+I wrote my function as follows: 
+def force_to_acceleration(m,F):
+    """This function calculates the acceleration of a body of mass m[kg] when a force F[N] is applied on it
+    Input: m[kg], F[N]
+    Output: a[m/s^2]"""
+    a = F/m
+    return a
+I wrote comments showing where I was writing the function and where I was calling it to calculate outputs.
+I calculated the outputs through these 3 lines:
+print("The acceleration of a body of mass 150kg when a force of 100N is acting on it is", force_to_acceleration(150,100), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 22N is acting on it is", force_to_acceleration(150,22), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 450N is acting on it is", force_to_acceleration(150,450), "m/s^2.")
+And the answers were as follows: 
+The acceleration of a body of mass 150kg when a force of 100N is acting on it is 0.6666666666666666 m/s^2.
+The acceleration of a body of mass 150kg when a force of 22N is acting on it is 0.14666666666666667 m/s^2.
+The acceleration of a body of mass 150kg when a force of 450N is acting on it is 3.0 m/s^2.
+
+Problem 3:
+I inserted a markdown cell and copied the instructions of problem 3 into it.
+I then created a seperate jupyter notebook file under the same file location, named hw4_arianamihandoost_functions.py
+I wrote the function as follows:
+def acceleration(u1,u2,t1,t2):
+    """This function takes the different speeds[m/s] (u1,u2) of a body at times[s] t1 and t2 and calculates the acceleration[m/s^2] of the body.
+    Input: u1[m/s], u2[m/s], t1[s], t2[s]
+    Output: a[m/s^2]"""
+    a = (u2-u1)/(t2-t1)
+    return a
+I went back to my notebook titled hw4_arianamihandoost and imported this function by writing:
+from hw4_arianamihandoost_functions import acceleration
+I then calculated all the outputs by writing these lines of code:
+print("Acceleration when given the speeds and times:")
+print("Acceleration 1:", acceleration(10,13,0,2), "m/s^2.")
+print("Acceleration 2:", acceleration(15,30,10,14), "m/s^2.")
+print("Acceleration 3:", acceleration(32,36,14,16), "m/s^2.")
+print("Acceleration 4:", acceleration(42,20,28,32), "m/s^2.")
+print("Acceleration 5:", acceleration(20,22,0,10), "m/s^2.")
+And the answers were as follows: 
+Acceleration when given the speeds and times:
+Acceleration 1: 1.5 m/s^2.
+Acceleration 2: 3.75 m/s^2.
+Acceleration 3: 2.0 m/s^2.
+Acceleration 4: -5.5 m/s^2.
+Acceleration 5: 0.2 m/s^2.
+I checked my answers by plugging them into a calculator and making sure the answers matched.
+2 test cases I could use to verify the code works as it should are:
+1) Looking at the first row, subtracting 10 from 13 (u2-u1) and dividing the answer by 2 minus 0 (t2-t1), to get 1.5.
+2) Looking at the fifth row, subtracting 20 from 22 (u2-u1) and dividing the answer by 10 minus 0 (t2-t1), to get 0.2.
+
+Problem 4:
+I inserted a new markdown cell and copied the instructions from problem 4 into it.
+I inserted a code cell below that and began with print("Problem 4").
+To create a list velocity with numbers starting from 0 to 100 with a step of 10, I wrote:
+velocity = list(range(0,100,10))
+print(velocity)
+To create a list time with numbers from 0 to 1000 with a step of 100, I wrote:
+time = list(range(0,1000,100))
+print(time)
+To print the 3rd up to and including the 5th element, and the 8th velocity element, I wrote:
+print(time[2:5], velocity[7])
+To get the 8th velocity element, I used the number 7. Since python starts counting from 0, the 7th index number corresponds to the 8th element.
+I called the acceleration function I made previously to calculate an acceleration for the given velocity pairs and corresponding times:
+print("The acceleration of a target for each velocity pair:")
+print("Pair 1 acceleration =", acceleration(velocity[2],velocity[3],time[2],time[3]), "m/s^2.")
+print("Pair 2 acceleration =", acceleration(velocity[3],velocity[4],time[3],time[4]), "m/s^2.")
+print("Pair 3 acceleration =", acceleration(velocity[4],velocity[7],time[4],time[7]), "m/s^2.")
+The answers were as follows:
+The acceleration of a target for each velocity pair:
+Pair 1 acceleration = 0.1 m/s^2.
+Pair 2 acceleration = 0.1 m/s^2.
+Pair 3 acceleration = 0.1 m/s^2.
+I then changed the 5th element of velocity to 90 by doing:
+velocity[4]=90
+print(velocity)
+I made a new markdown cell underneath this to explain why this worked. 
+I was able to do this to velocity because it is a list, and lists are mutable, thus elements can be modified.
+
+Problem 5:
+My jupyter notebook was already located under Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost.
+I went to my GitHub desktop app under myLocalPhzRepository and committed my changes with this message: doing hw4 jupyter. I then pushed to origin.
+I took a screenshot using the snipping tool, and saved the picture under this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw4_arianamihandoost\hw4_arianamihandoost_prob5_screenshot1.PNG
+I then right clicked my hw4_arianamihandoost folder and clicked send to, and then zip file. I then copied this zip file into the handins folder so that it could be turned in.
+
+*****OUT: Tues Feb 1 18:05:27 EST 2022
+
+*****IN: Thurs Feb 3 0:03:27 EST 2022
+Homework 4
+
+Problem 1:
+I opened file explorer and navigated to my local PHZ repository at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then opened my handin folder and right clicked to make a new folder titled hw4_arianamihandoost to put my finished zip file in.
+I also made a folder titled hw4_arianamihandoost under my homework folder to put all the different components of this assignment in before zipping them.
+I opened jupyter notebook by opening Anaconda Prompt through the windows search bar, and typing jupyter notebook. 
+On jupyter notebook, I navigated to Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost and created a new Python 3 notebook titled hw4_arianamihandoost.
+I wrote my name, assignment number, and the date at the top of the notebook as comments.
+
+Problem 2:
+I inserted a cell below my name, assignment, and date and changed it to a markdown cell. I then copied problem 1's instructions from the HW4 file on canvas, and copied the mass and acceleration pairs.
+I inserted a code cell underneath that and wrote print("Problem 2"). To calculate F for the mass an acceleration pairs, I did the following:
+print("F1 =", 10*5)
+print("F2 =", 15*10)
+print("F3 =", 20*5)
+print("F4 =", 40*3)
+Where the answers are as follows: 
+F1 = 50
+F2 = 150
+F3 = 100
+F4 = 120
+I didn't want to make problem 2 look cluttered, and since there were sort of 2 parts to the problem, I copied the second half of the instructions in a new markdown cell underneath the mass and acceleration pair answers.
+I inserted a code cell under that, and started off with print("Problem 2 continued").
+I wrote my function as follows: 
+def force_to_acceleration(m,F):
+    """This function calculates the acceleration of a body of mass m[kg] when a force F[N] is applied on it
+    Input: m[kg], F[N]
+    Output: a[m/s^2]"""
+    a = F/m
+    return a
+I wrote comments showing where I was writing the function and where I was calling it to calculate outputs.
+I calculated the outputs through these 3 lines:
+print("The acceleration of a body of mass 150kg when a force of 100N is acting on it is", force_to_acceleration(150,100), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 22N is acting on it is", force_to_acceleration(150,22), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 450N is acting on it is", force_to_acceleration(150,450), "m/s^2.")
+And the answers were as follows: 
+The acceleration of a body of mass 150kg when a force of 100N is acting on it is 0.6666666666666666 m/s^2.
+The acceleration of a body of mass 150kg when a force of 22N is acting on it is 0.14666666666666667 m/s^2.
+The acceleration of a body of mass 150kg when a force of 450N is acting on it is 3.0 m/s^2.
+
+Problem 3:
+I inserted a markdown cell and copied the instructions of problem 3 into it.
+I then created a seperate jupyter notebook file under the same file location, named hw4_arianamihandoost_functions.py
+I wrote the function as follows:
+def acceleration(u1,u2,t1,t2):
+    """This function takes the different speeds[m/s] (u1,u2) of a body at times[s] t1 and t2 and calculates the acceleration[m/s^2] of the body.
+    Input: u1[m/s], u2[m/s], t1[s], t2[s]
+    Output: a[m/s^2]"""
+    a = (u2-u1)/(t2-t1)
+    return a
+I went back to my notebook titled hw4_arianamihandoost and imported this function by writing:
+from hw4_arianamihandoost_functions import acceleration
+I then calculated all the outputs by writing these lines of code:
+print("Acceleration when given the speeds and times:")
+print("Acceleration 1:", acceleration(10,13,0,2), "m/s^2.")
+print("Acceleration 2:", acceleration(15,30,10,14), "m/s^2.")
+print("Acceleration 3:", acceleration(32,36,14,16), "m/s^2.")
+print("Acceleration 4:", acceleration(42,20,28,32), "m/s^2.")
+print("Acceleration 5:", acceleration(20,22,0,10), "m/s^2.")
+And the answers were as follows: 
+Acceleration when given the speeds and times:
+Acceleration 1: 1.5 m/s^2.
+Acceleration 2: 3.75 m/s^2.
+Acceleration 3: 2.0 m/s^2.
+Acceleration 4: -5.5 m/s^2.
+Acceleration 5: 0.2 m/s^2.
+I checked my answers by plugging them into a calculator and making sure the answers matched.
+2 test cases I could use to verify the code works as it should are:
+1) I could subtract 1(u1) from 3(u2), (u2-u1), and divide the answer by 2(t2) minus 0(t1), (t2-t1), to get 1. My inputs would be 1,3,0,2.
+2) I could subtract 2(u1) from 0(u2), (u2-u1), and divide the answer by 0(t2) minus 1(t1), (t2-t1), to get 2. My inputs would be 2,0,1,0.
+When I plugged these test numbers in, I got the expected answers, so I know my code is working.
+
+Problem 4:
+I inserted a new markdown cell and copied the instructions from problem 4 into it.
+I inserted a code cell below that and began with print("Problem 4").
+To create a list velocity with numbers starting from 0 to 100 with a step of 10, I wrote:
+velocity = list(range(0,100,10))
+print(velocity)
+To create a list time with numbers from 0 to 1000 with a step of 100, I wrote:
+time = list(range(0,1000,100))
+print(time)
+To print the 3rd up to and including the 5th element, and the 8th velocity element, I wrote:
+print(time[2:5], velocity[7])
+To get the 8th velocity element, I used the number 7. Since python starts counting from 0, the 7th index number corresponds to the 8th element.
+I called the acceleration function I made previously to calculate an acceleration for the given velocity pairs and corresponding times:
+print("The acceleration of a target for each velocity pair:")
+print("Pair 1 acceleration =", acceleration(velocity[2],velocity[3],time[2],time[3]), "m/s^2.")
+print("Pair 2 acceleration =", acceleration(velocity[3],velocity[4],time[3],time[4]), "m/s^2.")
+print("Pair 3 acceleration =", acceleration(velocity[4],velocity[7],time[4],time[7]), "m/s^2.")
+The answers were as follows:
+The acceleration of a target for each velocity pair:
+Pair 1 acceleration = 0.1 m/s^2.
+Pair 2 acceleration = 0.1 m/s^2.
+Pair 3 acceleration = 0.1 m/s^2.
+I then changed the 5th element of velocity to 90 by doing:
+velocity[4]=90
+print(velocity)
+I made a new markdown cell underneath this to explain why this worked. 
+I was able to do this to velocity because it is a list, and lists are mutable, thus elements can be modified.
+
+Problem 5:
+My jupyter notebook was already located under Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost.
+I went to my GitHub desktop app under myLocalPhzRepository and committed my changes with this message: doing hw4 jupyter. I then pushed to origin.
+I took a screenshot using the snipping tool, and saved the picture under this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw4_arianamihandoost\hw4_arianamihandoost_prob5_screenshot1.PNG
+I then right clicked my hw4_arianamihandoost folder and clicked send to, and then zip file. I then copied this zip file into the handins folder so that it could be turned in.
+
+*****OUT: Thurs Feb 3 0:17:42 EST 2022
+
+*****IN: Mon Feb 7 18:02:31 EST 2022
+
+Homework 5:
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+rootOne = quadratic(1,-1,-12)
+
+*****OUT: Mon Feb 7 18:48:35 EST 2022
+
+*****IN: Mon Feb 7 20:55:16 EST 2022
+
+Homework 5:
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I imported numpy underneath this as np.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+roots = quadratic(1,-1,-12)
+And I printed the results like this:
+print("The roots are", roots[0], "and", roots[1])
+Which output the following:
+The roots are 4.0 and -3.0
+
+Problem 3:
+I created the list student_h and populated it with the given values. 
+It took me a really long time to figure this question out without using an if statement or while loop.
+Eventually, to create the function, I came up with this solution, even though I don't think it's what the professor was looking for:
+def ft_to_m_cm(element):
+    """Takes as input a value/single element from student_h and returns the height in a list [m, cm] (rounds cm up).
+    Input: list[element] in feet
+    Output: [meters, cm]"""
+    
+    feet = (np.floor(element)) #5.01 = 5 feet (using the first element as an example)
+    inches = (element - feet)*100 #5.01 - 5 * 100 = 1 inch
+    
+    temp = feet *.3048 #5.0 ft *.3048 = 1.524 meters
+    temp = temp + (inches*.0254) #1.524 + (1*.0254) = 1.5494 meters total
+    
+    meters = np.floor(temp) #1.0 m
+    cm = np.ceil((temp - meters)*100) #1.5494 m - 1.0 m = .5494 m * 100 = 54.94 cm = 55
+    
+    output = [meters, cm]
+    
+    return output
+
+I first isolated the feet value in the element with np.floor so it only takes the number in the ones place.
+I then found the inches value by subtracting the feet value I just found from the element, isolating the number in the 100ths place.
+I then created a new variable, temp, to store the value of "feet" in meters. 
+I then converted inches to meters, and added it to the meters from temp to sum the total amount of meters in the element.
+I then used np.floor on temp to isolate the number of meters, and set it equal to the variable meters.
+Similarly, I used np.ceil on a value of (temp-meters)*100, which gives the total number of centimeters, rounded up.
+I assigned meters and centimeters to a list to output.
+To call the function for all values of student_h, I wrote a for loop instead of having to rewrite the same print statement:
+for index in range(len(student_h)):
+    student = ft_to_m_cm(student_h[index])
+    print("Student", index+1, "has a height of", student[0], "meters and", student[1], "cm.")
+This gave the following output:
+Student 1 has a height of 1.0 meters and 55.0 cm.
+Student 2 has a height of 1.0 meters and 48.0 cm.
+Student 3 has a height of 1.0 meters and 88.0 cm.
+Student 4 has a height of 1.0 meters and 71.0 cm.
+Student 5 has a height of 2.0 meters and 11.0 cm.
+
+*****OUT: Tues Feb 8 0:10:57 EST 2022
+
+*****IN: Tues Feb 8 22:40:51 EST 2022
+
+Homework 5:
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I imported numpy underneath this as np.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+roots = quadratic(1,-1,-12)
+And I printed the results like this:
+print("The roots are", roots[0], "and", roots[1])
+Which output the following:
+The roots are 4.0 and -3.0
+
+Problem 3:
+I created the list student_h and populated it with the given values. 
+It took me a really long time to figure this question out without using an if statement or while loop.
+Eventually, to create the function, I came up with this solution, even though I don't think it's what the professor was looking for:
+def ft_to_m_cm(element):
+    """Takes as input a value/single element from student_h and returns the height in a list [m, cm] (rounds cm up).
+    Input: list[element] in feet
+    Output: [meters, cm]"""
+    
+    feet = (np.floor(element)) #5.01 = 5 feet (using the first element as an example)
+    inches = (element - feet)*100 #5.01 - 5 * 100 = 1 inch
+    
+    temp = feet *.3048 #5.0 ft *.3048 = 1.524 meters
+    temp = temp + (inches*.0254) #1.524 + (1*.0254) = 1.5494 meters total
+    
+    meters = np.floor(temp) #1.0 m
+    cm = np.ceil((temp - meters)*100) #1.5494 m - 1.0 m = .5494 m * 100 = 54.94 cm = 55
+    
+    output = [meters, cm]
+    
+    return output
+
+I first isolated the feet value in the element with np.floor so it only takes the number in the ones place.
+I then found the inches value by subtracting the feet value I just found from the element, isolating the number in the 100ths place.
+I then created a new variable, temp, to store the value of "feet" in meters. 
+I then converted inches to meters, and added it to the meters from temp to sum the total amount of meters in the element.
+I then used np.floor on temp to isolate the number of meters, and set it equal to the variable meters.
+Similarly, I used np.ceil on a value of (temp-meters)*100, which gives the total number of centimeters, rounded up.
+I assigned meters and centimeters to a list to output.
+To call the function for all values of student_h, I wrote a for loop instead of having to rewrite the same print statement:
+for index in range(len(student_h)):
+    student = ft_to_m_cm(student_h[index])
+    print("Student", index+1, "has a height of", student[0], "meters and", student[1], "cm.")
+This gave the following output:
+Student 1 has a height of 1.0 meters and 55.0 cm.
+Student 2 has a height of 1.0 meters and 48.0 cm.
+Student 3 has a height of 1.0 meters and 88.0 cm.
+Student 4 has a height of 1.0 meters and 71.0 cm.
+Student 5 has a height of 2.0 meters and 11.0 cm.
+
+Problem 4:
+I first copied the instructions in a new markdown cell.
+I then created a seperate .py file in my jupyter notebook by named hw5_arianamihandoost_functions.py at this location:
+Desktop/classes/phz3150/myLocalPhzFolder/homework/hw5_arianamihandoost/hw5_arianamihandoost_functions.py
+I created a new function as follows:
+def displacement(u_init, t, a):
+    """This function calculates the total displacement of a body during a time interval t, when the body has initial speed u_init and a constant acceleration a.
+    Input: u_init[m/s], t[s], a[m/s^2]
+    Output: s[m]"""
+    
+    s = ((u_init)*t)+(0.5*a*(t**2))
+    
+    return s
+I saved this .py file and went back to my main homework file.
+I created a new code cell underneath the markdown cell, and imported the function:
+from hw5_arianamihandoost_functions import displacement
+I then made these, one variable and 2 lists:
+u_init = 0
+a = [10,20,30]
+t = [2,4,14]
+And called the function displacement like this:
+for index in range(3):
+    print("Displacement", index+1, "is", displacement(u_init, t[index], a[index]), "meters.")
+It gave the following outputs:
+Displacement 1 is 20.0 meters.
+Displacement 2 is 160.0 meters.
+Displacement 3 is 2940.0 meters.
+I made sure the outputs were correct by plugging them into a scientific calculator and using the given formula.
+I got the same answers.
+
+*****OUT: Feb 8 23:23:57 EST 2022
+
+*****IN: Feb 9 13:35:51 EST 2022
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I imported numpy underneath this as np.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+x1,x2 = quadratic(1,-1,-12)
+And I printed the results like this:
+print("The roots are", x1, "and", x2)
+Which output the following:
+The roots are 4.0 and -3.0
+
+Problem 3:
+I created the list student_h and populated it with the given values. 
+It took me a really long time to figure this question out without using an if statement or while loop.
+Eventually, to create the function, I came up with this solution, even though I don't think it's what the professor was looking for:
+def ft_to_m_cm(element):
+    """Takes as input a value/single element from student_h and returns the height in a list [m, cm] (rounds cm up).
+    Input: list[element] in feet
+    Output: [meters, cm]"""
+    
+    feet = (np.floor(element)) #5.01 = 5 feet (using the first element as an example)
+    inches = (element - feet)*100 #5.01 - 5 * 100 = 1 inch
+    
+    temp = feet *.3048 #5.0 ft *.3048 = 1.524 meters
+    temp = temp + (inches*.0254) #1.524 + (1*.0254) = 1.5494 meters total
+    
+    meters = np.floor(temp) #1.0 m
+    cm = np.ceil((temp - meters)*100) #1.5494 m - 1.0 m = .5494 m * 100 = 54.94 cm = 55
+    
+    output = [meters, cm]
+    
+    return output
+
+I first isolated the feet value in the element with np.floor so it only takes the number in the ones place.
+I then found the inches value by subtracting the feet value I just found from the element, isolating the number in the 100ths place.
+I then created a new variable, temp, to store the value of "feet" in meters. 
+I then converted inches to meters, and added it to the meters from temp to sum the total amount of meters in the element.
+I then used np.floor on temp to isolate the number of meters, and set it equal to the variable meters.
+Similarly, I used np.ceil on a value of (temp-meters)*100, which gives the total number of centimeters, rounded up.
+I assigned meters and centimeters to a list to output.
+To call the function for all values of student_h, I wrote a for loop instead of having to rewrite the same print statement:
+for index in range(len(student_h)):
+    student = ft_to_m_cm(student_h[index])
+    print("Student", index+1, "has a height of", student[0], "meters and", student[1], "cm.")
+This gave the following output:
+Student 1 has a height of 1.0 meters and 55.0 cm.
+Student 2 has a height of 1.0 meters and 48.0 cm.
+Student 3 has a height of 1.0 meters and 88.0 cm.
+Student 4 has a height of 1.0 meters and 71.0 cm.
+Student 5 has a height of 2.0 meters and 11.0 cm.
+
+Problem 4:
+I first copied the instructions in a new markdown cell.
+I then created a seperate .py file in my jupyter notebook by named hw5_arianamihandoost_functions.py at this location:
+Desktop/classes/phz3150/myLocalPhzFolder/homework/hw5_arianamihandoost/hw5_arianamihandoost_functions.py
+I created a new function as follows:
+def displacement(u_init, t, a):
+    """This function calculates the total displacement of a body during a time interval t, when the body has initial speed u_init and a constant acceleration a.
+    Input: u_init[m/s], t[s], a[m/s^2]
+    Output: s[m]"""
+    
+    s = ((u_init)*t)+(0.5*a*(t**2))
+    
+    return s
+I saved this .py file and went back to my main homework file.
+I created a new code cell underneath the markdown cell, and imported the function:
+from hw5_arianamihandoost_functions import displacement
+I then made these, one variable and 2 lists:
+u_init = 0
+a = [10,20,30]
+t = [2,4,14]
+And called the function displacement like this:
+for index in range(3):
+    print("Displacement", index+1, "is", displacement(u_init, t[index], a[index]), "meters.")
+It gave the following outputs:
+Displacement 1 is 20.0 meters.
+Displacement 2 is 160.0 meters.
+Displacement 3 is 2940.0 meters.
+I made sure the outputs were correct by plugging them into a scientific calculator and using the given formula.
+I got the same answers.
+
+Problem 5:
+I committed the finalized jupyter notebook to github through the GitHub desktop app. 
+I used the commit message: hw5 notebook completed.
+I pushed to origin.
+I took a screenshot of this change being committed and saved as hw5_arianamihandoost_prob5_screenshot1.png
+I saved the screenshot under this location: 
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost_prob5_screenshot1.png
+Before I make the zip file, I will copy this finalized log into my hw5_arianamihandoost folder.
+To create the zip file, since all my homework files are saved under my hw5_arianamihandoost folder, I will right click the folder and click send to in order to zip the folder, and then copy this zip file into my handins folder.
+I will then use this zip file in the handins folder and turn in the assignment.
+
+*****OUT: Feb 9 14:14:57 EST 2022

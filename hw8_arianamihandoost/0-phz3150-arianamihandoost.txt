@@ -1,0 +1,2802 @@
+Ariana Mihandoost
+
+Log for PHZ 3150, Spring 2022
+
+*****IN: Tues Jan 11 13:52:40 EST 2022
+
+Made a directory for the class here:
+
+C:\Users\starr\Desktop\classes\phz3150
+
+Opened Notepad, started this log, saved as:
+
+C:\Users\starr\Desktop\classes\phz3150\0-phz3150-arianamihandoost.txt
+
+Made a directory for handins here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin
+
+Made a directory for homework 1 here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin\hw1_arianamihandoost
+
+Copied and pasted hw1-survey.txt from webcourses:
+
+UCF Physics PHZ 3150: Introduction to Numerical Computing
+
+           Name: Ariana Mihandoost
+          Email: ari.mi@knights.ucf.edu
+	  Phone: (407)782-8302
+          Major: Photonics/Optics
+           Year: First year
+             ID: 5016314
+
+How did you hear about this course?
+
+   The photonics flowchart listed this course as an alternative to engineering analysis.
+
+Do you have a laptop you can bring to class, install software on, etc.?
+
+   Yes.
+
+What operating system and version does it run?
+
+   Windows 10
+
+How much free disk space does it have?
+
+   858 Gb
+
+What operating systems are you comfortable working in?
+
+   Windows.
+
+What computer classes have you taken, including high school,
+extracurricular, etc.?
+
+   I have taken Concepts in Computer Science which went over the basics of Python.
+
+Have you ever programmed a computer?
+
+   Yes.
+
+   In what language(s)? 
+      
+      Python.
+
+   Summarize your experience:
+      
+      It was mostly easy to grasp, but once we finished learning loops and began to dive into the more complicated aspects of lists/arrays I began to find it more difficult and struggled more.
+
+Have you taken statistics or probability?
+	
+   No.
+
+Why are you taking this course?
+
+   I believe that it is a valuable skill to be proficient in at least one coding language, and Python seems to be the easiest to grasp.
+
+Are there particular topics you hope to learn?
+
+   I would just like to learn how to speed up my work flow.
+
+If you have worked with scientific data or modeling before, briefly
+describe your experience:
+
+   I have not worked with scientific data or modeling before.
+
+Have you ever been involved with a science club or similar?  If so,
+describe:
+
+   I have not been involved with a science club.
+
+Made a new directory called books here:
+
+C:\Users\starr\Desktop\classes\books
+
+Went here:
+
+https://www.greenteapress.com/thinkpython/thinkpython.pdf
+
+Clicked the printer icon and saved as PDF here:
+
+C:\Users\starr\Desktop\classes\books\thinkpython.pdf
+
+*****OUT: Tues Jan 11 14:32:59
+
+*****IN: Wed Jan 19 12:52:50 EST 2022
+
+Made a new directory for homework 2 here:
+
+C:\Users\starr\Desktop\classes\phz3150\homework\homework2_arianamihandoost
+
+Problem 1a:
+
+I went to https://webcourses.ucf.edu/courses/1400233/files/folder/Handouts/Installation%20instructions to find the installation instructions.
+Based off the instructions, I went to https://conda.io/miniconda.html to download python vers. 3.7 with the 64-bit windows installer.
+Then, I opened the miniconda command prompt and started a python session by entering "python".
+I updated miniconda packages with the command "conda update --all".
+I installed the additional requested packages with the command "conda install numpy scipy ipython matplotlib".
+I then entered the command "conda install jupyter" to be able to run jupyter.
+I opened jupyter notebook and took a screenshot by pressing Fn+PrtSc
+I saved the screenshot to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_parta.png
+Next, I opened another miniconda command prompt and entered "jupyter --vers" to find the python version I was running.
+I took a screenshot using Fn+PrtSc and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_partapython
+
+Problem 1b:
+
+I went to https://git-scm.com/download/win and downloaded the 64-bit Git for Windows setup. I set the install path as C:\Program Files\Git
+I also went to https://desktop.github.com/ to download the github desktop app. I synced it with the classroom phz3150_classroom_structure by first selectingmy school email (ari.mi@knights.ucf.net) 
+and then clicking clone repository and pasting the url of the class repository, which was https://github.com/phz3150/phz3150_classroom_structure-ari-mi2002
+I took a screenshot using Fn+PrtSc and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_partbgithub.png
+
+I then realized that I named the screenshot wrong, so I renamed it as C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1b_screenshot1.png
+
+*****OUT: Wed Jan 19 14:30:13 EST 2022
+
+*****IN: Wed Jan 19 14:58:41 EST 2022
+
+I realized that for Problem 1a, I took a screenshot of the wrong screen when trying to show my python version. I took a new screenshot of my jupyter notebook and saved it here:
+C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1a_screenshot2
+
+I also went back and fixed the naming convention for my first screenshot, which was of the home page of the jupyter notebook. I saved it here:
+C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1a_screenshot1.png
+
+*****OUT: Wed Jan 19 15:17:13 EST 2022 
+
+*****IN: Wed Jan 19 15:34:08 EST 2022 
+
+Problem 2:
+
+An English sentence that has the correct syntax but incorrect tokens:
+Today$ I walked my dog%
+
+An English sentence that has incorrect syntax but correct tokens:
+walked, I Today dog my.
+
+The main feature of natural languages that prevents their use as programming languages is the fact that natural languages are ambiguous, redundant, and not literal.
+Ambiguity prevents natural languages from being programming languages because a sentence in a natural language can derive meaning from context clues and other non-verbal cues that make the meaning vary based on the instance in which its being said.
+Natural languages are redundant as a result of their ambiguity, meaning that certain points can be repeated in a way that would be unnecessary when programming.
+Natural languages are also not always literal, given that many phrases have double meanings such as idioms and metaphors. If you were to try to use an idiom in programming, the computer may not produce the results that were actually desired, since it can't understand the true meaning of the code.
+
+Problem 3:
+
+I went to the classroom files on Canvas, to HW1, and downloaded the hw1-survey.txt.
+I dragged this file into the location C:\Users\starr\Desktop\classes\phz3150\gitclassroomassignmentrepository\phz3150_classroom_structure-ari-mi2002\HW\HW1\hw1-survey.txt
+Then I went to the GitHub desktop app, viewed my changes, and committed the change to main.
+I then took a new screenshot of this, and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob3_screenshot1.png
+
+*****OUT: Wed Jan 19 16:21:06 EST 2022
+
+*****IN:  Wed Jan 19 20:49:45 EST 2022
+
+I pushed the changes to origin, and went to the classroom directory in a browser and took a screenshot of the changes that were made.
+I saved it here: C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob3_screenshot2.png
+I then completed the hello world GitHub tutorial at https://guides.github.com/activities/hello-world/
+
+*****OUT: Wed Jan 19 21:50:00 EST 2022
+
+*****IN: Sun Jan 23 15:02:32 EST 2022
+
+Start HW 3:
+
+Problem 1:
+I right clicked to make a new folder titled hw3_arianamihandoost under my handin folder at this location:
+C:\Users\starr\Desktop\classes\phz3150\handin\hw3_arianamihandoost
+
+Problem 2:
+I got confused and needed help.
+
+*****OUT: Sun Jan 23 15:18:13 EST 2022
+
+*****IN: Mon Jan 24 14:38:02 EST 2022
+
+HW 3:
+
+Problem 1:
+I right clicked to make a new folder titled hw3_arianamihandoost under my handin folder at this location:
+C:\Users\starr\Desktop\classes\phz3150\handin\hw3_arianamihandoost
+
+Problem 2a: 
+I created the myLocalPhzFolder within my local phz 3150 folder by going onto the GitHub desktop app.
+I selected File, new repository, and named my repository myLocalPhzFolder. I chose the local path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then published my repository under my personal GitHub account.
+
+Problem 2bi:
+I put my course log under revision control by copying my course log into myLocalPhzFolder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\0-phz3150-arianamihandoost.txt
+I also copied all of the folders from my phz3150 folder at C:\Users\starr\Desktop\classes\phz3150 into myLocalPhzFolder. I did so by highlighting all of my folders, copying them, and pasting them into myLocalPhzFolder.
+I then committed my changes (for adding the folders) to main by writing this message: added all my phz3150 files to myLocalPhzFolder.
+I committed the change of adding my course log by writing this message: added course log to myLocalPhzFolder.
+I pushed the changes to origin. I made sure there is a backup on GitHub by going to my GitHub browser and checking that all of my files are there under the myLocalPhzFolder repository.
+
+Problem 2bii:
+I used Firefox to navigate to my personal GitHub repository. I went to ari-mi2002/myLocalPhzFolder repository and took a screenshot using Fn+PrtSc.
+The screenshot shows that all of my folders of the phz3150 folder as well as my course log.
+I saved the screenshot to this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2bii_screenshot1.png
+
+Problem 2c:
+I put the folder test-git under revision control by following these steps:
+I went to the GitHub desktop app, clicked File, then clicked New Repository. I named the repository test-git and set the local path as C:\Users\starr\Desktop\classes\phz3150. I then clicked Create Repository.
+
+Problem 2d:
+I copied the blank hw1-survey.txt file from this path: C:\Users\starr\Desktop\classes\phz3150\gitclassroomassignmentrepository\phz3150_classroom_structure-ari-mi2002\HW\HW1
+I then pasted it into the test-git folder at this path: C:\Users\starr\Desktop\classes\phz3150\test-git\hw1-survey.txt
+I wrote the commit comment: added hw1-survey.txt and committed the changes to main. 
+I took a screenshot of the changes before being committed on my GitHub desktop app by pressing Fn+PrtSc, and saved it at this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2d_screenshot1.png
+I then went back to my test-git folder and deleted the hw1-survey.txt file from the folder.
+I went back onto the GitHub desktop app and wrote the commit comment: Deleted hw1-survey.txt
+I took a screenshot of the changes before being committed on my GitHub desktop app by pressing Fn+PrtSc, and saved it at this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2d_screenshot2.png
+
+Problem 2e:
+I took a screenshot of the commit history for my log on my GitHub desktop app by pressing Fn+PrtSc, and saved it at this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost\hw3_arianamihandoost_prob2e_screenshot1.png
+
+Problem 3:
+I started jupyter notebook by opening miniconda through the start menu and typing the prompt "jupyter notebook".
+I went to my hw3_arianamihandoost folder under Desktop/classes/phz3150/myLocalPhzFolder/homeworkhw3_arianamihandoost
+I clicked new and made a new python 3 notebook. I changed the name to hw3_arianamihandoost_test_notebook.
+I changed the cell from a code cell to a markdown cell wrote a description on the first line like this : This is my practice notebook.
+I defined these variables as follows:
+x = 10
+y = 100
+z = x*y
+w = y-x
+print(z, w)
+I made a variable named min = 3.
+min is not a good name to use for a variable because it is also the name of a function, as in it takes the minimum of things.
+I also explained this in my jupiter notebook.
+I then defined and printed these variables as follows:
+q = 1
+print(q)
+q = q + 1
+print(q)
+print(q*10)
+
+Problem 4:
+Currently all of my work for homework 3 is located in myLocalPhzFolder at: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw3_arianamihandoost
+In order to turn in this assignment, I will right click the hw3_arianamihandoost folder and send to a zip file to be able to turn it in.
+I will then copy the unzipped files into my HW3 folder within the classroom structure repository at C:\Users\starr\Desktop\classes\phz3150\gitclassroomassignmentrepository\phz3150_classroom_structure-ari-mi2002\HW\HW3
+I will also copy the unzipped file into my homework folder at C:\Users\starr\Desktop\classes\phz3150\homework\hw3_arianamihandoost
+I will a
+lso copy the zipped file into my handins folder at C:\Users\starr\Desktop\classes\phz3150\handin
+I will make sure to copy the finalized version of this log into myLocalPhzFolder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder
+I will then commit those changes and push to origin.
+
+*****OUT: Mon Jan 24 16:37:29 EST 2022
+
+*****IN: Mon Jan 31 14:54:44 EST 2022
+
+Homework 4
+
+Problem 1:
+I opened file explorer and navigated to my local PHZ repository at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then opened my handin folder and right clicked to make a new folder titled hw4_arianamihandoost to put my finished zip file in.
+I also made a folder titled hw4_arianamihandoost under my homework folder to put all the different components of this assignment in before zipping them.
+I opened jupyter notebook by opening Anaconda Prompt through the windows search bar, and typing jupyter notebook. 
+On jupyter notebook, I navigated to Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost and created a new Python 3 notebook titled hw4_arianamihandoost.
+I wrote my name, assignment number, and the date at the top of the notebook as comments.
+
+Problem 2:
+I inserted a cell below my name, assignment, and date and changed it to a markdown cell. I then copied problem 1's instructions from the HW4 file on canvas, and copied the mass and acceleration pairs.
+I inserted a code cell underneath that and wrote print("Problem 2"). To calculate F for the mass an acceleration pairs, I did the following:
+print("F1 =", 10*5)
+print("F2 =", 15*10)
+print("F3 =", 20*5)
+print("F4 =", 40*3)
+Where the answers are as follows: 
+F1 = 50
+F2 = 150
+F3 = 100
+F4 = 120
+I didn't want to make problem 2 look cluttered, and since there were sort of 2 parts to the problem, I copied the second half of the instructions in a new markdown cell underneath the mass and acceleration pair answers.
+I inserted a code cell under that, and started off with print("Problem 2 continued").
+I wrote my function as follows: 
+def force_to_acceleration(m,F):
+    """This function calculates the acceleration of a body of mass m[kg] when a force F[N] is applied on it
+    Input: m[kg], F[N]
+    Output: a[m/s^2]"""
+    a = F/m
+    return a
+I wrote comments showing where I was writing the function and where I was calling it to calculate outputs.
+I calculated the outputs through these 3 lines:
+print("The acceleration of a body of mass 150kg when a force of 100N is acting on it is", force_to_acceleration(150,100), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 22N is acting on it is", force_to_acceleration(150,22), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 450N is acting on it is", force_to_acceleration(150,450), "m/s^2.")
+And the answers were as follows: 
+The acceleration of a body of mass 150kg when a force of 100N is acting on it is 0.6666666666666666 m/s^2.
+The acceleration of a body of mass 150kg when a force of 22N is acting on it is 0.14666666666666667 m/s^2.
+The acceleration of a body of mass 150kg when a force of 450N is acting on it is 3.0 m/s^2.
+
+Problem 3:
+I inserted a markdown cell and copied the instructions of problem 3 into it.
+I then created a seperate jupyter notebook file under the same file location, named hw4_arianamihandoost_functions.py
+I wrote the function as follows:
+def acceleration(u1,u2,t1,t2):
+    """This function takes the different speeds[m/s] (u1,u2) of a body at times[s] t1 and t2 and calculates the acceleration[m/s^2] of the body.
+    Input: u1[m/s], u2[m/s], t1[s], t2[s]
+    Output: a[m/s^2]"""
+    a = (u2-u1)/(t2-t1)
+    return a
+I went back to my notebook titled hw4_arianamihandoost and imported this function by writing:
+from hw4_arianamihandoost_functions import acceleration
+I then calculated all the outputs by writing these lines of code:
+print("Acceleration when given the speeds and times:")
+print("Acceleration 1:", acceleration(10,13,0,2), "m/s^2.")
+print("Acceleration 2:", acceleration(15,30,10,14), "m/s^2.")
+print("Acceleration 3:", acceleration(32,36,14,16), "m/s^2.")
+print("Acceleration 4:", acceleration(42,20,28,32), "m/s^2.")
+print("Acceleration 5:", acceleration(20,22,0,10), "m/s^2.")
+And the answers were as follows: 
+Acceleration when given the speeds and times:
+Acceleration 1: 1.5 m/s^2.
+Acceleration 2: 3.75 m/s^2.
+Acceleration 3: 2.0 m/s^2.
+Acceleration 4: -5.5 m/s^2.
+Acceleration 5: 0.2 m/s^2.
+I checked my answers by plugging them into a calculator and making sure the answers matched.
+2 test cases I could use to verify the code works as it should are:
+1) Looking at the first row, subtracting 10 from 13 (u2-u1) and dividing the answer by 2 minus 0 (t2-t1), to get 1.5.
+2) Looking at the fifth row, subtracting 20 from 22 (u2-u1) and dividing the answer by 10 minus 0 (t2-t1), to get 0.2.
+
+Problem 4:
+I inserted a new markdown cell and copied the instructions from problem 4 into it.
+I inserted a code cell below that and began with print("Problem 4").
+To create a list velocity with numbers starting from 0 to 100 with a step of 10, I wrote:
+velocity = list(range(0,100,10))
+print(velocity)
+To create a list time with numbers from 0 to 1000 with a step of 100, I wrote:
+time = list(range(0,1000,100))
+print(time)
+To print the 3rd up to and including the 5th element, and the 8th velocity element, I wrote:
+print(time[2:5], velocity[7])
+To get the 8th velocity element, I used the number 7. Since python starts counting from 0, the 7th index number corresponds to the 8th element.
+I couldn't understand the instructions at this point, and needed help. I committed all of my changes in myLocalPhzFolder and pushed to origin.
+
+*****OUT: Mon Jan 31 17:14:58 EST 2022
+
+*****IN: Tues Feb 1 17:29:16 EST 2022
+
+Homework 4
+
+Problem 1:
+I opened file explorer and navigated to my local PHZ repository at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then opened my handin folder and right clicked to make a new folder titled hw4_arianamihandoost to put my finished zip file in.
+I also made a folder titled hw4_arianamihandoost under my homework folder to put all the different components of this assignment in before zipping them.
+I opened jupyter notebook by opening Anaconda Prompt through the windows search bar, and typing jupyter notebook. 
+On jupyter notebook, I navigated to Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost and created a new Python 3 notebook titled hw4_arianamihandoost.
+I wrote my name, assignment number, and the date at the top of the notebook as comments.
+
+Problem 2:
+I inserted a cell below my name, assignment, and date and changed it to a markdown cell. I then copied problem 1's instructions from the HW4 file on canvas, and copied the mass and acceleration pairs.
+I inserted a code cell underneath that and wrote print("Problem 2"). To calculate F for the mass an acceleration pairs, I did the following:
+print("F1 =", 10*5)
+print("F2 =", 15*10)
+print("F3 =", 20*5)
+print("F4 =", 40*3)
+Where the answers are as follows: 
+F1 = 50
+F2 = 150
+F3 = 100
+F4 = 120
+I didn't want to make problem 2 look cluttered, and since there were sort of 2 parts to the problem, I copied the second half of the instructions in a new markdown cell underneath the mass and acceleration pair answers.
+I inserted a code cell under that, and started off with print("Problem 2 continued").
+I wrote my function as follows: 
+def force_to_acceleration(m,F):
+    """This function calculates the acceleration of a body of mass m[kg] when a force F[N] is applied on it
+    Input: m[kg], F[N]
+    Output: a[m/s^2]"""
+    a = F/m
+    return a
+I wrote comments showing where I was writing the function and where I was calling it to calculate outputs.
+I calculated the outputs through these 3 lines:
+print("The acceleration of a body of mass 150kg when a force of 100N is acting on it is", force_to_acceleration(150,100), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 22N is acting on it is", force_to_acceleration(150,22), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 450N is acting on it is", force_to_acceleration(150,450), "m/s^2.")
+And the answers were as follows: 
+The acceleration of a body of mass 150kg when a force of 100N is acting on it is 0.6666666666666666 m/s^2.
+The acceleration of a body of mass 150kg when a force of 22N is acting on it is 0.14666666666666667 m/s^2.
+The acceleration of a body of mass 150kg when a force of 450N is acting on it is 3.0 m/s^2.
+
+Problem 3:
+I inserted a markdown cell and copied the instructions of problem 3 into it.
+I then created a seperate jupyter notebook file under the same file location, named hw4_arianamihandoost_functions.py
+I wrote the function as follows:
+def acceleration(u1,u2,t1,t2):
+    """This function takes the different speeds[m/s] (u1,u2) of a body at times[s] t1 and t2 and calculates the acceleration[m/s^2] of the body.
+    Input: u1[m/s], u2[m/s], t1[s], t2[s]
+    Output: a[m/s^2]"""
+    a = (u2-u1)/(t2-t1)
+    return a
+I went back to my notebook titled hw4_arianamihandoost and imported this function by writing:
+from hw4_arianamihandoost_functions import acceleration
+I then calculated all the outputs by writing these lines of code:
+print("Acceleration when given the speeds and times:")
+print("Acceleration 1:", acceleration(10,13,0,2), "m/s^2.")
+print("Acceleration 2:", acceleration(15,30,10,14), "m/s^2.")
+print("Acceleration 3:", acceleration(32,36,14,16), "m/s^2.")
+print("Acceleration 4:", acceleration(42,20,28,32), "m/s^2.")
+print("Acceleration 5:", acceleration(20,22,0,10), "m/s^2.")
+And the answers were as follows: 
+Acceleration when given the speeds and times:
+Acceleration 1: 1.5 m/s^2.
+Acceleration 2: 3.75 m/s^2.
+Acceleration 3: 2.0 m/s^2.
+Acceleration 4: -5.5 m/s^2.
+Acceleration 5: 0.2 m/s^2.
+I checked my answers by plugging them into a calculator and making sure the answers matched.
+2 test cases I could use to verify the code works as it should are:
+1) Looking at the first row, subtracting 10 from 13 (u2-u1) and dividing the answer by 2 minus 0 (t2-t1), to get 1.5.
+2) Looking at the fifth row, subtracting 20 from 22 (u2-u1) and dividing the answer by 10 minus 0 (t2-t1), to get 0.2.
+
+Problem 4:
+I inserted a new markdown cell and copied the instructions from problem 4 into it.
+I inserted a code cell below that and began with print("Problem 4").
+To create a list velocity with numbers starting from 0 to 100 with a step of 10, I wrote:
+velocity = list(range(0,100,10))
+print(velocity)
+To create a list time with numbers from 0 to 1000 with a step of 100, I wrote:
+time = list(range(0,1000,100))
+print(time)
+To print the 3rd up to and including the 5th element, and the 8th velocity element, I wrote:
+print(time[2:5], velocity[7])
+To get the 8th velocity element, I used the number 7. Since python starts counting from 0, the 7th index number corresponds to the 8th element.
+I called the acceleration function I made previously to calculate an acceleration for the given velocity pairs and corresponding times:
+print("The acceleration of a target for each velocity pair:")
+print("Pair 1 acceleration =", acceleration(velocity[2],velocity[3],time[2],time[3]), "m/s^2.")
+print("Pair 2 acceleration =", acceleration(velocity[3],velocity[4],time[3],time[4]), "m/s^2.")
+print("Pair 3 acceleration =", acceleration(velocity[4],velocity[7],time[4],time[7]), "m/s^2.")
+The answers were as follows:
+The acceleration of a target for each velocity pair:
+Pair 1 acceleration = 0.1 m/s^2.
+Pair 2 acceleration = 0.1 m/s^2.
+Pair 3 acceleration = 0.1 m/s^2.
+I then changed the 5th element of velocity to 90 by doing:
+velocity[4]=90
+print(velocity)
+I made a new markdown cell underneath this to explain why this worked. 
+I was able to do this to velocity because it is a list, and lists are mutable, thus elements can be modified.
+
+Problem 5:
+My jupyter notebook was already located under Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost.
+I went to my GitHub desktop app under myLocalPhzRepository and committed my changes with this message: doing hw4 jupyter. I then pushed to origin.
+I took a screenshot using the snipping tool, and saved the picture under this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw4_arianamihandoost\hw4_arianamihandoost_prob5_screenshot1.PNG
+I then right clicked my hw4_arianamihandoost folder and clicked send to, and then zip file. I then copied this zip file into the handins folder so that it could be turned in.
+
+*****OUT: Tues Feb 1 18:05:27 EST 2022
+
+*****IN: Thurs Feb 3 0:03:27 EST 2022
+Homework 4
+
+Problem 1:
+I opened file explorer and navigated to my local PHZ repository at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder.
+I then opened my handin folder and right clicked to make a new folder titled hw4_arianamihandoost to put my finished zip file in.
+I also made a folder titled hw4_arianamihandoost under my homework folder to put all the different components of this assignment in before zipping them.
+I opened jupyter notebook by opening Anaconda Prompt through the windows search bar, and typing jupyter notebook. 
+On jupyter notebook, I navigated to Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost and created a new Python 3 notebook titled hw4_arianamihandoost.
+I wrote my name, assignment number, and the date at the top of the notebook as comments.
+
+Problem 2:
+I inserted a cell below my name, assignment, and date and changed it to a markdown cell. I then copied problem 1's instructions from the HW4 file on canvas, and copied the mass and acceleration pairs.
+I inserted a code cell underneath that and wrote print("Problem 2"). To calculate F for the mass an acceleration pairs, I did the following:
+print("F1 =", 10*5)
+print("F2 =", 15*10)
+print("F3 =", 20*5)
+print("F4 =", 40*3)
+Where the answers are as follows: 
+F1 = 50
+F2 = 150
+F3 = 100
+F4 = 120
+I didn't want to make problem 2 look cluttered, and since there were sort of 2 parts to the problem, I copied the second half of the instructions in a new markdown cell underneath the mass and acceleration pair answers.
+I inserted a code cell under that, and started off with print("Problem 2 continued").
+I wrote my function as follows: 
+def force_to_acceleration(m,F):
+    """This function calculates the acceleration of a body of mass m[kg] when a force F[N] is applied on it
+    Input: m[kg], F[N]
+    Output: a[m/s^2]"""
+    a = F/m
+    return a
+I wrote comments showing where I was writing the function and where I was calling it to calculate outputs.
+I calculated the outputs through these 3 lines:
+print("The acceleration of a body of mass 150kg when a force of 100N is acting on it is", force_to_acceleration(150,100), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 22N is acting on it is", force_to_acceleration(150,22), "m/s^2.")
+print("The acceleration of a body of mass 150kg when a force of 450N is acting on it is", force_to_acceleration(150,450), "m/s^2.")
+And the answers were as follows: 
+The acceleration of a body of mass 150kg when a force of 100N is acting on it is 0.6666666666666666 m/s^2.
+The acceleration of a body of mass 150kg when a force of 22N is acting on it is 0.14666666666666667 m/s^2.
+The acceleration of a body of mass 150kg when a force of 450N is acting on it is 3.0 m/s^2.
+
+Problem 3:
+I inserted a markdown cell and copied the instructions of problem 3 into it.
+I then created a seperate jupyter notebook file under the same file location, named hw4_arianamihandoost_functions.py
+I wrote the function as follows:
+def acceleration(u1,u2,t1,t2):
+    """This function takes the different speeds[m/s] (u1,u2) of a body at times[s] t1 and t2 and calculates the acceleration[m/s^2] of the body.
+    Input: u1[m/s], u2[m/s], t1[s], t2[s]
+    Output: a[m/s^2]"""
+    a = (u2-u1)/(t2-t1)
+    return a
+I went back to my notebook titled hw4_arianamihandoost and imported this function by writing:
+from hw4_arianamihandoost_functions import acceleration
+I then calculated all the outputs by writing these lines of code:
+print("Acceleration when given the speeds and times:")
+print("Acceleration 1:", acceleration(10,13,0,2), "m/s^2.")
+print("Acceleration 2:", acceleration(15,30,10,14), "m/s^2.")
+print("Acceleration 3:", acceleration(32,36,14,16), "m/s^2.")
+print("Acceleration 4:", acceleration(42,20,28,32), "m/s^2.")
+print("Acceleration 5:", acceleration(20,22,0,10), "m/s^2.")
+And the answers were as follows: 
+Acceleration when given the speeds and times:
+Acceleration 1: 1.5 m/s^2.
+Acceleration 2: 3.75 m/s^2.
+Acceleration 3: 2.0 m/s^2.
+Acceleration 4: -5.5 m/s^2.
+Acceleration 5: 0.2 m/s^2.
+I checked my answers by plugging them into a calculator and making sure the answers matched.
+2 test cases I could use to verify the code works as it should are:
+1) I could subtract 1(u1) from 3(u2), (u2-u1), and divide the answer by 2(t2) minus 0(t1), (t2-t1), to get 1. My inputs would be 1,3,0,2.
+2) I could subtract 2(u1) from 0(u2), (u2-u1), and divide the answer by 0(t2) minus 1(t1), (t2-t1), to get 2. My inputs would be 2,0,1,0.
+When I plugged these test numbers in, I got the expected answers, so I know my code is working.
+
+Problem 4:
+I inserted a new markdown cell and copied the instructions from problem 4 into it.
+I inserted a code cell below that and began with print("Problem 4").
+To create a list velocity with numbers starting from 0 to 100 with a step of 10, I wrote:
+velocity = list(range(0,100,10))
+print(velocity)
+To create a list time with numbers from 0 to 1000 with a step of 100, I wrote:
+time = list(range(0,1000,100))
+print(time)
+To print the 3rd up to and including the 5th element, and the 8th velocity element, I wrote:
+print(time[2:5], velocity[7])
+To get the 8th velocity element, I used the number 7. Since python starts counting from 0, the 7th index number corresponds to the 8th element.
+I called the acceleration function I made previously to calculate an acceleration for the given velocity pairs and corresponding times:
+print("The acceleration of a target for each velocity pair:")
+print("Pair 1 acceleration =", acceleration(velocity[2],velocity[3],time[2],time[3]), "m/s^2.")
+print("Pair 2 acceleration =", acceleration(velocity[3],velocity[4],time[3],time[4]), "m/s^2.")
+print("Pair 3 acceleration =", acceleration(velocity[4],velocity[7],time[4],time[7]), "m/s^2.")
+The answers were as follows:
+The acceleration of a target for each velocity pair:
+Pair 1 acceleration = 0.1 m/s^2.
+Pair 2 acceleration = 0.1 m/s^2.
+Pair 3 acceleration = 0.1 m/s^2.
+I then changed the 5th element of velocity to 90 by doing:
+velocity[4]=90
+print(velocity)
+I made a new markdown cell underneath this to explain why this worked. 
+I was able to do this to velocity because it is a list, and lists are mutable, thus elements can be modified.
+
+Problem 5:
+My jupyter notebook was already located under Desktop/classes/phz3150/myLocalPhzFolder/homework/hw4_arianamihandoost.
+I went to my GitHub desktop app under myLocalPhzRepository and committed my changes with this message: doing hw4 jupyter. I then pushed to origin.
+I took a screenshot using the snipping tool, and saved the picture under this location: C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw4_arianamihandoost\hw4_arianamihandoost_prob5_screenshot1.PNG
+I then right clicked my hw4_arianamihandoost folder and clicked send to, and then zip file. I then copied this zip file into the handins folder so that it could be turned in.
+
+*****OUT: Thurs Feb 3 0:17:42 EST 2022
+
+*****IN: Mon Feb 7 18:02:31 EST 2022
+
+Homework 5:
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+rootOne = quadratic(1,-1,-12)
+
+*****OUT: Mon Feb 7 18:48:35 EST 2022
+
+*****IN: Mon Feb 7 20:55:16 EST 2022
+
+Homework 5:
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I imported numpy underneath this as np.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+roots = quadratic(1,-1,-12)
+And I printed the results like this:
+print("The roots are", roots[0], "and", roots[1])
+Which output the following:
+The roots are 4.0 and -3.0
+
+Problem 3:
+I created the list student_h and populated it with the given values. 
+It took me a really long time to figure this question out without using an if statement or while loop.
+Eventually, to create the function, I came up with this solution, even though I don't think it's what the professor was looking for:
+def ft_to_m_cm(element):
+    """Takes as input a value/single element from student_h and returns the height in a list [m, cm] (rounds cm up).
+    Input: list[element] in feet
+    Output: [meters, cm]"""
+    
+    feet = (np.floor(element)) #5.01 = 5 feet (using the first element as an example)
+    inches = (element - feet)*100 #5.01 - 5 * 100 = 1 inch
+    
+    temp = feet *.3048 #5.0 ft *.3048 = 1.524 meters
+    temp = temp + (inches*.0254) #1.524 + (1*.0254) = 1.5494 meters total
+    
+    meters = np.floor(temp) #1.0 m
+    cm = np.ceil((temp - meters)*100) #1.5494 m - 1.0 m = .5494 m * 100 = 54.94 cm = 55
+    
+    output = [meters, cm]
+    
+    return output
+
+I first isolated the feet value in the element with np.floor so it only takes the number in the ones place.
+I then found the inches value by subtracting the feet value I just found from the element, isolating the number in the 100ths place.
+I then created a new variable, temp, to store the value of "feet" in meters. 
+I then converted inches to meters, and added it to the meters from temp to sum the total amount of meters in the element.
+I then used np.floor on temp to isolate the number of meters, and set it equal to the variable meters.
+Similarly, I used np.ceil on a value of (temp-meters)*100, which gives the total number of centimeters, rounded up.
+I assigned meters and centimeters to a list to output.
+To call the function for all values of student_h, I wrote a for loop instead of having to rewrite the same print statement:
+for index in range(len(student_h)):
+    student = ft_to_m_cm(student_h[index])
+    print("Student", index+1, "has a height of", student[0], "meters and", student[1], "cm.")
+This gave the following output:
+Student 1 has a height of 1.0 meters and 55.0 cm.
+Student 2 has a height of 1.0 meters and 48.0 cm.
+Student 3 has a height of 1.0 meters and 88.0 cm.
+Student 4 has a height of 1.0 meters and 71.0 cm.
+Student 5 has a height of 2.0 meters and 11.0 cm.
+
+*****OUT: Tues Feb 8 0:10:57 EST 2022
+
+*****IN: Tues Feb 8 22:40:51 EST 2022
+
+Homework 5:
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I imported numpy underneath this as np.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+roots = quadratic(1,-1,-12)
+And I printed the results like this:
+print("The roots are", roots[0], "and", roots[1])
+Which output the following:
+The roots are 4.0 and -3.0
+
+Problem 3:
+I created the list student_h and populated it with the given values. 
+It took me a really long time to figure this question out without using an if statement or while loop.
+Eventually, to create the function, I came up with this solution, even though I don't think it's what the professor was looking for:
+def ft_to_m_cm(element):
+    """Takes as input a value/single element from student_h and returns the height in a list [m, cm] (rounds cm up).
+    Input: list[element] in feet
+    Output: [meters, cm]"""
+    
+    feet = (np.floor(element)) #5.01 = 5 feet (using the first element as an example)
+    inches = (element - feet)*100 #5.01 - 5 * 100 = 1 inch
+    
+    temp = feet *.3048 #5.0 ft *.3048 = 1.524 meters
+    temp = temp + (inches*.0254) #1.524 + (1*.0254) = 1.5494 meters total
+    
+    meters = np.floor(temp) #1.0 m
+    cm = np.ceil((temp - meters)*100) #1.5494 m - 1.0 m = .5494 m * 100 = 54.94 cm = 55
+    
+    output = [meters, cm]
+    
+    return output
+
+I first isolated the feet value in the element with np.floor so it only takes the number in the ones place.
+I then found the inches value by subtracting the feet value I just found from the element, isolating the number in the 100ths place.
+I then created a new variable, temp, to store the value of "feet" in meters. 
+I then converted inches to meters, and added it to the meters from temp to sum the total amount of meters in the element.
+I then used np.floor on temp to isolate the number of meters, and set it equal to the variable meters.
+Similarly, I used np.ceil on a value of (temp-meters)*100, which gives the total number of centimeters, rounded up.
+I assigned meters and centimeters to a list to output.
+To call the function for all values of student_h, I wrote a for loop instead of having to rewrite the same print statement:
+for index in range(len(student_h)):
+    student = ft_to_m_cm(student_h[index])
+    print("Student", index+1, "has a height of", student[0], "meters and", student[1], "cm.")
+This gave the following output:
+Student 1 has a height of 1.0 meters and 55.0 cm.
+Student 2 has a height of 1.0 meters and 48.0 cm.
+Student 3 has a height of 1.0 meters and 88.0 cm.
+Student 4 has a height of 1.0 meters and 71.0 cm.
+Student 5 has a height of 2.0 meters and 11.0 cm.
+
+Problem 4:
+I first copied the instructions in a new markdown cell.
+I then created a seperate .py file in my jupyter notebook by named hw5_arianamihandoost_functions.py at this location:
+Desktop/classes/phz3150/myLocalPhzFolder/homework/hw5_arianamihandoost/hw5_arianamihandoost_functions.py
+I created a new function as follows:
+def displacement(u_init, t, a):
+    """This function calculates the total displacement of a body during a time interval t, when the body has initial speed u_init and a constant acceleration a.
+    Input: u_init[m/s], t[s], a[m/s^2]
+    Output: s[m]"""
+    
+    s = ((u_init)*t)+(0.5*a*(t**2))
+    
+    return s
+I saved this .py file and went back to my main homework file.
+I created a new code cell underneath the markdown cell, and imported the function:
+from hw5_arianamihandoost_functions import displacement
+I then made these, one variable and 2 lists:
+u_init = 0
+a = [10,20,30]
+t = [2,4,14]
+And called the function displacement like this:
+for index in range(3):
+    print("Displacement", index+1, "is", displacement(u_init, t[index], a[index]), "meters.")
+It gave the following outputs:
+Displacement 1 is 20.0 meters.
+Displacement 2 is 160.0 meters.
+Displacement 3 is 2940.0 meters.
+I made sure the outputs were correct by plugging them into a scientific calculator and using the given formula.
+I got the same answers.
+
+*****OUT: Feb 8 23:23:57 EST 2022
+
+*****IN: Feb 9 13:35:51 EST 2022
+
+Problem 1:
+I made a new folder named hw5_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw5_arianamihandoost
+I also made a new folder named hw5_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost
+I opened the anaconda command prompt and entered jupyter notebook to open my notebook.
+I created a new python 3 notebook under the path C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost.ipynb.
+I committed this change and pushed it to Git hub on the github desktop app with the commit message "started hw5".
+I wrote my name, assignment number (5), and the date as comments at the top of the notebook.
+I imported numpy underneath this as np.
+I made a new markdown cell underneath this and wrote Problem 2 along with copying its instructions.
+
+Problem 2:
+I created a new function called quadratic(a,b,c) as follows:
+def quadratic(a,b,c):
+    """This function solves for the roots of 𝑎𝑥^2+𝑏𝑥+𝑐=0 and returns a list containing both of the roots,
+    given the 3 coefficients.
+    Inputs: a, b, c
+    Outputs: list1 = [root1, root2]"""
+    root1 = (-b+((b**2-(4*a*c))**.5))/(2*a)
+    root2 = (-b-((b**2-(4*a*c))**.5))/(2*a)
+    
+    list1 = [root1, root2]
+    
+    return list1
+Since the instructions asked me to return the outputs as a list, I just assigned the two outputs to 2 variables individually, and then assigned them to a list.
+I then calculated the roots of x^2-x-12=0 by calling the function as follows:
+x1,x2 = quadratic(1,-1,-12)
+And I printed the results like this:
+print("The roots are", x1, "and", x2)
+Which output the following:
+The roots are 4.0 and -3.0
+
+Problem 3:
+I created the list student_h and populated it with the given values. 
+It took me a really long time to figure this question out without using an if statement or while loop.
+Eventually, to create the function, I came up with this solution, even though I don't think it's what the professor was looking for:
+def ft_to_m_cm(element):
+    """Takes as input a value/single element from student_h and returns the height in a list [m, cm] (rounds cm up).
+    Input: list[element] in feet
+    Output: [meters, cm]"""
+    
+    feet = (np.floor(element)) #5.01 = 5 feet (using the first element as an example)
+    inches = (element - feet)*100 #5.01 - 5 * 100 = 1 inch
+    
+    temp = feet *.3048 #5.0 ft *.3048 = 1.524 meters
+    temp = temp + (inches*.0254) #1.524 + (1*.0254) = 1.5494 meters total
+    
+    meters = np.floor(temp) #1.0 m
+    cm = np.ceil((temp - meters)*100) #1.5494 m - 1.0 m = .5494 m * 100 = 54.94 cm = 55
+    
+    output = [meters, cm]
+    
+    return output
+
+I first isolated the feet value in the element with np.floor so it only takes the number in the ones place.
+I then found the inches value by subtracting the feet value I just found from the element, isolating the number in the 100ths place.
+I then created a new variable, temp, to store the value of "feet" in meters. 
+I then converted inches to meters, and added it to the meters from temp to sum the total amount of meters in the element.
+I then used np.floor on temp to isolate the number of meters, and set it equal to the variable meters.
+Similarly, I used np.ceil on a value of (temp-meters)*100, which gives the total number of centimeters, rounded up.
+I assigned meters and centimeters to a list to output.
+To call the function for all values of student_h, I wrote a for loop instead of having to rewrite the same print statement:
+for index in range(len(student_h)):
+    student = ft_to_m_cm(student_h[index])
+    print("Student", index+1, "has a height of", student[0], "meters and", student[1], "cm.")
+This gave the following output:
+Student 1 has a height of 1.0 meters and 55.0 cm.
+Student 2 has a height of 1.0 meters and 48.0 cm.
+Student 3 has a height of 1.0 meters and 88.0 cm.
+Student 4 has a height of 1.0 meters and 71.0 cm.
+Student 5 has a height of 2.0 meters and 11.0 cm.
+
+Problem 4:
+I first copied the instructions in a new markdown cell.
+I then created a seperate .py file in my jupyter notebook by named hw5_arianamihandoost_functions.py at this location:
+Desktop/classes/phz3150/myLocalPhzFolder/homework/hw5_arianamihandoost/hw5_arianamihandoost_functions.py
+I created a new function as follows:
+def displacement(u_init, t, a):
+    """This function calculates the total displacement of a body during a time interval t, when the body has initial speed u_init and a constant acceleration a.
+    Input: u_init[m/s], t[s], a[m/s^2]
+    Output: s[m]"""
+    
+    s = ((u_init)*t)+(0.5*a*(t**2))
+    
+    return s
+I saved this .py file and went back to my main homework file.
+I created a new code cell underneath the markdown cell, and imported the function:
+from hw5_arianamihandoost_functions import displacement
+I then made these, one variable and 2 lists:
+u_init = 0
+a = [10,20,30]
+t = [2,4,14]
+And called the function displacement like this:
+for index in range(3):
+    print("Displacement", index+1, "is", displacement(u_init, t[index], a[index]), "meters.")
+It gave the following outputs:
+Displacement 1 is 20.0 meters.
+Displacement 2 is 160.0 meters.
+Displacement 3 is 2940.0 meters.
+I made sure the outputs were correct by plugging them into a scientific calculator and using the given formula.
+I got the same answers.
+
+Problem 5:
+I committed the finalized jupyter notebook to github through the GitHub desktop app. 
+I used the commit message: hw5 notebook completed.
+I pushed to origin.
+I took a screenshot of this change being committed and saved as hw5_arianamihandoost_prob5_screenshot1.png
+I saved the screenshot under this location: 
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw5_arianamihandoost\hw5_arianamihandoost_prob5_screenshot1.png
+Before I make the zip file, I will copy this finalized log into my hw5_arianamihandoost folder.
+To create the zip file, since all my homework files are saved under my hw5_arianamihandoost folder, I will right click the folder and click send to in order to zip the folder, and then copy this zip file into my handins folder.
+I will then use this zip file in the handins folder and turn in the assignment.
+
+*****OUT: Feb 9 14:14:57 EST 2022
+
+*****IN: Feb 16 17:54:52 EST 2022
+
+Problem 1:
+I made a new folder called hw6_arianamihandoost under:
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw6_arianamihandoost
+I then opened jupyter notebook useing the miniconda prompt and made a new Python 3 notebook titled hw6_arianamihandoost under this location:
+Desktop/classes/phz3150/myLocalPhzFolder/homework/hw6_arianamihandoost/hw6_arianamihandoost
+I committed this change and pushed it to GitHub using the commit message "started hw6"
+I made a comment with my name, assignment number, and date using markdown.
+
+Problem 2:
+I made a new markdown cell with the problem number as well as the problem instructions.
+I imported numpy and matplotlib.pyplot as np and plt
+I made and array x as x = np.arange(1, 100.5, .5), then y and z as y = np.log10(x), z = np.sqrt(x)
+I increased the figure size by doing plt.figure( figsize = ( 8,8 ) )
+I then finished the rest of the problem like this:
+print("Problem 2:")
+plt.plot(y, color = "red", linestyle = "--", linewidth = "2", marker = "o", markersize = "2")
+plt.plot(z, color = "blue", linestyle = "-", linewidth = "1", marker = "x", markersize = "1")
+plt.xticks( fontsize = 15 )
+plt.yticks( fontsize = 15 )
+plt.xlabel("x", fontsize = 15)
+plt.ylabel("y", fontsize = 15)
+And saved the figure like this:
+plt.savefig( 'hw6_arianamihandoost_figure1.pdf', format = 'pdf', 
+            dpi = 1200, bbox_inches = 'tight', pad_inches = 0.3 )
+
+Problem 3:
+I seperated this problem into parts to organize my answers. 
+For part 1, with array q, I solved it as follows:
+q = np.array([45, 24, 5, 30, 3, 67, 33, 60, 65, 13, 82, 75, 21, 77, 67, 8, 86, 62, 23, 70, 11, 70, 21, 15, 84, 51, 6, 79, 78, 66, 2, 93, 49, 74, 23, 85, 25, 38, 1, 89])
+print("Problem 3:")
+print("\nq:")
+print(q)
+print("\nq>50 locations:")
+print(np.where(q>50))
+print("\nq>50 and q<70:")
+print(q[np.where((q>50) & (q<70))])
+These solutions gave me the correct outputs.
+For part 2, with q_list and q_tuple, I solved it as follows:
+q_list = list(q)
+print("Problem 3:")
+#Print the 12th up to and including the 14th elements of the list q_list.
+print(q_list[11:14])
+#Change element 28 of the list to be 42.0.
+q_list[27] = 42 
+print(q_list[27]) #This works because lists are mutable
+#Make a tuple q_tuple out of q. Print the 20th element of q_tuple.
+q_tuple = tuple(q)
+print(q_tuple[19])
+#Change element 21 of q_tuple to be 44.0
+q_tuple[21] = 44 #This doesn't work because tuples are immutable
+At this point I committed my changes to the file and pushed to origin using the commit message "working on hw6"
+For problem 3 part 3, in order to find which words have a's and e's as well as the index location of the letters, I wrote the following code:
+word_list = ["twinkle", "twinkle", "little", "star"]
+for words in range(len(word_list)):
+    for character in word_list[words]:
+        if ( character == "e" ):
+            print("The word", word_list[words], "has the letter e at index location", word_list[words].find("e"))
+        elif ( character == "a" ):
+            print("The word", word_list[words], "has the letter e at index location", word_list[words].find("a"))
+Then, to check if the words "star" or "bright" were in the word list, I wrote the following code:
+if "star" in word_list:
+    print("The word list has star")
+else:
+    print("The word list doesn't have star")
+if "bright" in word_list:
+    print("The word list has bright")
+else:
+    print("The word list doesn't have bright")
+I had the following outputs for this problem:
+Problem 3:
+The word twinkle has the letter e at index location 6
+The word twinkle has the letter e at index location 6
+The word little has the letter e at index location 5
+The word star has the letter a at index location 2
+The word list has star
+The word list doesn't have bright
+
+Problem 4:
+To create the dictionary, I wrote the following function:
+
+And called it like this:
+print("Problem 4:")
+print("'three' is", word_to_number("three"))
+print("'seven' is", word_to_number("seven"))
+print("'twelve' is", word_to_number("twelve"))
+print("'sixteen' is", word_to_number("sixteen"))
+print("'nineteen' is", word_to_number("nineteen"))
+
+Problem 5:
+The finalized jupyter notebook is location in my hw6_arianamihandoost folder.
+I committed the finalized notebook and pushed to GitHub with the commit message "finished hw6"
+I took a screenshot to show the commit message and saved it as hw6_arianamihandoost_prob5_screenshot1.png
+I saved it to this location:
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw6_arianamihandoost\hw6_arianamihandoost_prob5_screenshot1.png
+To make the zip file, I will first copy my log into the hw6_arianamihandoost folder, then zip the folder and zopy the zip file into my handins folder.
+I will then submit the file on webcourses.
+
+*****OUT: Feb 16 20:55:38 EST 2022
+
+*****IN: Feb 19 16:10:07 EST 2022
+
+Problem 1:
+I made a new folder called hw7_arianamihandoost under my handin folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\handin\hw7_arianamihandoost
+I also made a folder called hw7_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw7_arianamihandoost
+I opened jupyter notebook using miniconda and made a new python 3 notebook named hw7_arianamihandoost under C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw7_arianamihandoost.
+I wrote my name, date, and assignment number at the top using comments.
+I committed these changes using the commit message "started hw7" and pushed to github.
+I then imported numpy as np.
+
+Problem 2:
+I made a new markdown cell and copied the problem number as well as the instructions to my notebook.
+To scan the words in a sentence, I first changed the sentence into a list:
+sentence = ["Deleting", "an", "item", "from", "a", "list", "or", "array", "while", "iterating", "over", "it", "is", "a", "Python", "problem", "that", "is", "well", "known", "to", "any", "experienced", "software", "developer"]
+To print the words, I wrote this code:
+#print out the words the sentence is made of
+for i in sentence:
+    print(i)
+To find the longest word with a for loop, I wrote the following code:
+#print out the longest word
+temp_max = sentence[0]
+for word in range(len(sentence)):
+    if (len(sentence[word])>len(temp_max)):
+        temp_max = sentence[word]
+
+print("\nProblem 2: part 2")
+print("With a for loop:", temp_max)
+To find the longest word with a while loop:
+#print out the longest word with a while loop
+i = 0
+new_max = sentence[0]
+while (i<len(sentence)):
+    if (len(sentence[i])>len(new_max)):
+        new_max = sentence[i]
+    i=i+1
+
+print("With a while loop:", new_max)
+To print only the unique letters in the first 6 words of the list, I wrote this code:
+#Scans the first 6 words and prints only the unique letters
+print("\nProblem 2, Part 3:")
+unique = []
+for word in sentence[0:6]:
+    for i in word:
+        i = i.lower()
+        if i not in unique:
+            unique.append(i)
+print(unique)
+
+Problem 3:
+I first copied the problem number and instructions into a markdown cell.
+I then created a new text file named hw7_support_funct.py under C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw7_arianamihandoost\hw7_support_funct.py
+To create a function that returns the y coordinates of the circle, I wrote this code in the text file:
+def circle(x,x0,y0,r):
+    """This function takes as input an array x, the coordinates of the center of the circle (x0,y0) and a radius r, and return all y coordinates of the circle with radius r
+    Input: Array x, coordinates of center (x0,y0), and radius r
+    Output: All the y coordinates for the circle"""
+    y = y0 + np.sqrt((r**2)-(x-x0)**2)
+    
+    return y
+I then imported the function to my main homework file:
+from hw7_support_funct import circle
+I also imported matplotlib as plt.
+I then ran the function:
+x = -8.+0.1*np.arange(220) 
+y = circle(x,2,2,10)
+I then plotted y aive
+plt.plot(y)
+This only gave me a half circle, because the np.sqrt only solves for the positive values of y. To get the negative values, I rewrote the function:
+def circle(x,x0,y0,r):
+    """This function takes as input an array x, the coordinates of the center of the circle (x0,y0) and a radius r, and return all y coordinates of the circle with radius r
+    Input: Array x, coordinates of center (x0,y0), and radius r
+    Output: All the y coordinates for the circle"""
+    y = y0 + np.sqrt((r**2) - ((x - x0)**2))
+    y2 = y0 - np.sqrt((r**2) - ((x - x0)**2))
+    
+    return y,y2
+I then called the function like this:
+x = -8.+0.1*np.arange(220) 
+y,y2 = circle(x,2,2,10)
+plt.figure(figsize=(8,8))
+plt.plot(y)
+plt.plot(y2)
+
+Problem 4:
+I first copied the problem number and instructions into a markdown cell.
+I then went into my hw7_support_funct.py file and wrote this new function:
+def order_array(input_array):
+    """This function takes as input an array of numbers and orders them from smaller to larger.
+    Input: input_array
+    Output: array of numbers in order"""
+    for i in range(len(input_array)):
+        for j in range(len(input_array)):
+            if input_array[i]<input_array[j]:
+                input_array[j],input_array[i] = input_array[i],input_array[j]
+    return input_array
+I then went back to my main homework file and then imported the function using:
+from hw7_support_funct import order_array
+I called the function as follows:
+x = np.array([4,5,2,10,42,22,8,12])
+print("Using my function:", order_array(x))
+And got the following output:
+Using my function: [ 2  4  5  8 10 12 22 42]
+I then tested this output using np.sort:
+print("Using np.sort:", np.sort(x))
+And got this result:
+Using np.sort: [ 2  4  5  8 10 12 22 42]
+
+Problem 5:
+To create the pyramid, I wrote the following code:
+numbers = "101010"
+for i in range(len(numbers)):
+    i += 1
+    print(numbers[0:i])
+
+for i in range(len(numbers)-1,0,-1):
+    print(numbers[0:i])
+This was the output:
+1
+10
+101
+1010
+10101
+101010
+10101
+1010
+101
+10
+1
+I couldnt get there to be spaces in between the letters without messing up the pyramid.
+
+Problem 6:
+I copied the finalized jupyter notebook to the handin\hw7_arianamihandoost folder and committed it to github with the commit message "finished hw7"
+I then pushed to origin.
+I took a screenshot of the commit message and saved it to my handin\hw7_arianamihandoost folder as hw7_arianamihandoost_prob6_screenshot1.png
+I then will copy my finalized log into the handin folder and right click the folder to zip it before I turn it in.
+
+*****OUT: Feb 19 20:40:53 EST 2022
+
+*****IN: Feb 22 17:47:44 EST 2022
+
+Problem 1:
+I started off the midterm by first downloading all of the necessary documents from files and making a new folder under my homework tab called midterm_arianamihandoost here:
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost
+I moved all the files for the midterm into that folder.
+I then imported numpy as np and matplotlib.pyplot as plt
+
+Problem 2:
+To keep track of where the user wants to travel to and from, I used 2 inputs:
+start_location = input("Where are you traveling from?")
+destination_location = input("Where are you traveling to?")
+I then made a list of all the possible locations that they are allowed to input:
+planets_and_moons = ['Mercury', 'Venus', 'Earth', 'Moon', 'Ceres', 'Mars', 'Jupiter' , 'Io', 'Europa', 'Saturn', 'Titan', 'Neptune', 'Pluto', 'Charon']
+I had a pretty good understanding of how to do this problem, however, I still kept running into a small error. 
+Before reading the bonus question I still had full intention of making sure my code would reprompt the user to re-enter either of the inputs if they were repeatedly invalid.
+I came up with the following code:
+
+if start_location and destination_location in planets_and_moons:
+    print("Great! The code will proceed.")
+elif start_location or destination_location not in planets_and_moons:
+    #should first one be if or while
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+However, these were the outcomes I noted.
+    
+#if the first input isnt valid, but the second one is, it still proceeds
+#if the first input is valid, but the second one isnt, the code catches it like it should
+#if both inputs are invalid, the code catches it
+#if both inputs are valid, the code disregards the loops like it should
+
+After leaving to ponder for a bit, I eventually fixed this by removing the "and" and writing the code like this instead:
+if start_location in planets_and_moons:
+    if destination_location in planets_and_moons:
+        print("Great! The code will proceed.")
+
+elif start_location or destination_location not in planets_and_moons:
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+*****OUT: Feb 22 20:45:58 EST 2022
+
+*****IN: Feb 22 21:53:26 EST 2022
+
+Problem 1:
+I started off the midterm by first downloading all of the necessary documents from files and making a new folder under my homework tab called midterm_arianamihandoost here:
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost
+I moved all the files for the midterm into that folder.
+I then imported numpy as np and matplotlib.pyplot as plt
+
+Problem 2:
+To keep track of where the user wants to travel to and from, I used 2 inputs:
+start_location = input("Where are you traveling from?")
+destination_location = input("Where are you traveling to?")
+I then made a list of all the possible locations that they are allowed to input:
+planets_and_moons = ['Mercury', 'Venus', 'Earth', 'Moon', 'Ceres', 'Mars', 'Jupiter' , 'Io', 'Europa', 'Saturn', 'Titan', 'Neptune', 'Pluto', 'Charon']
+I had a pretty good understanding of how to do this problem, however, I still kept running into a small error. 
+Before reading the bonus question I still had full intention of making sure my code would reprompt the user to re-enter either of the inputs if they were repeatedly invalid.
+I came up with the following code:
+
+if start_location and destination_location in planets_and_moons:
+    print("Great! The code will proceed.")
+elif start_location or destination_location not in planets_and_moons:
+    #should first one be if or while
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+However, these were the outcomes I noted.
+    
+#if the first input isnt valid, but the second one is, it still proceeds
+#if the first input is valid, but the second one isnt, the code catches it like it should
+#if both inputs are invalid, the code catches it
+#if both inputs are valid, the code disregards the loops like it should
+
+After leaving to ponder for a bit, I eventually fixed this by removing the "and" and writing the code like this instead:
+if start_location in planets_and_moons:
+    if destination_location in planets_and_moons:
+        print("Great! The code will proceed.")
+
+elif start_location or destination_location not in planets_and_moons:
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+Problem 3:
+A)
+To read the data, I did the following:
+space_distances_date1 = np.genfromtxt( "solar_system_date_1.dat", comments = "#" )
+B)
+To assign index values to the inputs that the user gave, I used the .index() function:
+start_body_i = planets_and_moons.index(start_location)
+destination_body_i = planets_and_moons.index(destination_location)
+C)
+Then, to call upon these index values in the solar_system_date_1 array of values, I did the following:
+distance = space_distances_date1[destination_body_i,start_body_i]
+print("The distance between your start and end points are", distance, "AU.")
+I got this output:
+The distance between your start and end points are 0.0029 AU.
+D)
+To calculate all of the times, I used the following loops/operations:
+avg_time = distance/(.001)
+Earth_Hours = distance/(.001)
+
+Earth_Years = 0
+while Earth_Hours > 8760:
+    Earth_Years += 1
+    Earth_Hours -= 8760
+
+Earth_Days = 0
+while Earth_Hours > 24:
+    Earth_Days += 1
+    Earth_Hours -= 24
+    
+Earth_Minutes = np.ceil((Earth_Hours*60) % 60)
+Earth_Hours = np.floor(Earth_Hours)
+
+print("It'll take", Earth_Years, "Earth years,", Earth_Days, "Earth days,", Earth_Hours, "Earth hours", Earth_Minutes, "Earth minutes from", start_location, "to", destination_location)
+I got the following output: 
+It'll take 0 Earth years, 0 Earth days, 2.0 Earth hours 54.0 Earth minutes from Jupiter to Io.
+E)
+To turn the code into a function, I made a new .py file named midterm_functions.py under C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost\midterm_functions.py
+I changed some things, such as removing the first "Great, the code will proceed." 
+I also removed the input prompts, since they are built into calling the function.
+I then called the function:
+from midterm_functions import planet_tour
+planet_tour('Earth', 'Mars')
+And got this output:
+Great! The code will proceed.
+The distance between your start and end points are 2.113 AU.
+It'll take 0 Earth years, 88 Earth days, 1.0 Earth hours 0.0 Earth minutes from Earth to Mars
+
+Problem 4)
+A)
+To tally the amount of fuel stops would need to be taken, I added the following code to the function:
+number_of_stops = np.ceil(distance/.65)
+print("You will have to stop for fuel", number_of_stops, "times.")
+For Earth to Mars, I got an output of 4 stops.
+B) 
+I updated the function with this section of code:
+    if (distance < .65):
+        numbers_of_stops = 0
+    else:
+        number_of_stops = np.ceil(distance/.65)
+         
+    if number_of_stops>0:
+        stop = []
+        for i in range(int(number_of_stops)):
+            stop.append(str(.65*(i+1)))
+
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will need to encounter stations for refueling at ')
+        if number_of_stops>1:
+            for i in range(len(stop)-1):
+                f.write(stop[i]+' AU, ')
+            f.write('and ' + stop[-1] + ' AU.')
+        else:
+            f.write(stop[0] + ' AU.') 
+    else:
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will not need to stop for fuel.')
+I append each interval at which a stop will be necessary to a list, turning the number into a string before appending it.
+I then open the file and wrote the initial statement.
+After the initial statement, the for loop appends each distance with a comma and units up until the last distance.
+The next line then appends the last distance with an 'and' and a period instead of a comma.
+If the distance of the trip is less than .65 AU, a message will be printed saying you will not need to stop for fuel.
+I was feeling confused about the directions at this point, so I decided to stop.
+
+*****OUT: Feb 23 1:17:04 EST 2022
+
+*****IN: Feb 23 14:23:49 EST 2022
+
+I changed my functions into 2 seperate functions, with all the commands required for problem 3 in "planet_tours" and all commands required for problem 4 in "planet_tours_update".
+I also changed the np.ceil command on line 90 of my function to np.floor, because the professors example resulted in only 3 stops, whereas mine resulted in 4 stops if I followed her directions to do np.ceil.
+For problem 4c, I renamed the file to message_to_station_1 for the function runs from Io to Jupiter and Earth to Venus, and showed that there is only one message because the last instance of the message overwrites all previous instances.
+I then renamed the file to message_to_station_2 for the function run from Earth to Pluto.
+
+*****OUT: Feb 23 14:49:54 EST 2022
+
+*****IN: Feb 26 19:34:04 EST 2022
+
+Problem 1:
+I started off the midterm by first downloading all of the necessary documents from files and making a new folder under my homework tab called midterm_arianamihandoost here:
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost
+I moved all the files for the midterm into that folder.
+I then imported numpy as np and matplotlib.pyplot as plt
+
+Problem 2:
+To keep track of where the user wants to travel to and from, I used 2 inputs:
+start_location = input("Where are you traveling from?")
+destination_location = input("Where are you traveling to?")
+I then made a list of all the possible locations that they are allowed to input:
+planets_and_moons = ['Mercury', 'Venus', 'Earth', 'Moon', 'Ceres', 'Mars', 'Jupiter' , 'Io', 'Europa', 'Saturn', 'Titan', 'Neptune', 'Pluto', 'Charon']
+I had a pretty good understanding of how to do this problem, however, I still kept running into a small error. 
+Before reading the bonus question I still had full intention of making sure my code would reprompt the user to re-enter either of the inputs if they were repeatedly invalid.
+I came up with the following code:
+
+if start_location and destination_location in planets_and_moons:
+    print("Great! The code will proceed.")
+elif start_location or destination_location not in planets_and_moons:
+    #should first one be if or while
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+However, these were the outcomes I noted.
+    
+#if the first input isnt valid, but the second one is, it still proceeds
+#if the first input is valid, but the second one isnt, the code catches it like it should
+#if both inputs are invalid, the code catches it
+#if both inputs are valid, the code disregards the loops like it should
+
+After leaving to ponder for a bit, I eventually fixed this by removing the "and" and writing the code like this instead:
+if start_location in planets_and_moons:
+    if destination_location in planets_and_moons:
+        print("Great! The code will proceed.")
+
+elif start_location or destination_location not in planets_and_moons:
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+Problem 3:
+A)
+To read the data, I did the following:
+space_distances_date1 = np.genfromtxt( "solar_system_date_1.dat", comments = "#" )
+B)
+To assign index values to the inputs that the user gave, I used the .index() function:
+start_body_i = planets_and_moons.index(start_location)
+destination_body_i = planets_and_moons.index(destination_location)
+C)
+Then, to call upon these index values in the solar_system_date_1 array of values, I did the following:
+distance = space_distances_date1[destination_body_i,start_body_i]
+print("The distance between your start and end points are", distance, "AU.")
+I got this output:
+The distance between your start and end points are 0.0029 AU.
+D)
+To calculate all of the times, I used the following loops/operations:
+avg_time = distance/(.001)
+Earth_Hours = distance/(.001)
+
+Earth_Years = 0
+while Earth_Hours > 8760:
+    Earth_Years += 1
+    Earth_Hours -= 8760
+
+Earth_Days = 0
+while Earth_Hours > 24:
+    Earth_Days += 1
+    Earth_Hours -= 24
+    
+Earth_Minutes = np.ceil((Earth_Hours*60) % 60)
+Earth_Hours = np.floor(Earth_Hours)
+
+print("It'll take", Earth_Years, "Earth years,", Earth_Days, "Earth days,", Earth_Hours, "Earth hours", Earth_Minutes, "Earth minutes from", start_location, "to", destination_location)
+I got the following output: 
+It'll take 0 Earth years, 0 Earth days, 2.0 Earth hours 54.0 Earth minutes from Jupiter to Io.
+E)
+To turn the code into a function, I made a new .py file named midterm_functions.py under C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost\midterm_functions.py
+I changed some things, such as removing the first "Great, the code will proceed." 
+I also removed the input prompts, since they are built into calling the function.
+I then called the function:
+from midterm_functions import planet_tour
+planet_tour('Earth', 'Mars')
+And got this output:
+Great! The code will proceed.
+The distance between your start and end points are 2.113 AU.
+It'll take 0 Earth years, 88 Earth days, 1.0 Earth hours 0.0 Earth minutes from Earth to Mars
+
+Problem 4:
+A)
+To tally the amount of fuel stops would need to be taken, I added the following code to the function:
+number_of_stops = np.floor(distance/.65)
+print("You will have to stop for fuel", number_of_stops, "times.")
+For Earth to Mars, I got an output of 4 stops.
+B) 
+I updated the function with this section of code:
+    if (distance < .65):
+        numbers_of_stops = 0
+    else:
+        number_of_stops = np.ceil(distance/.65)
+         
+    if number_of_stops>0:
+        stop = []
+        for i in range(int(number_of_stops)):
+            stop.append(str(.65*(i+1)))
+
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will need to encounter stations for refueling at ')
+        if number_of_stops>1:
+            for i in range(len(stop)-1):
+                f.write(stop[i]+' AU, ')
+            f.write('and ' + stop[-1] + ' AU.')
+        else:
+            f.write(stop[0] + ' AU.') 
+    else:
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will not need to stop for fuel.')
+I append each interval at which a stop will be necessary to a list, turning the number into a string before appending it.
+I then open the file and wrote the initial statement.
+After the initial statement, the for loop appends each distance with a comma and units up until the last distance.
+The next line then appends the last distance with an 'and' and a period instead of a comma.
+If the distance of the trip is less than .65 AU, a message will be printed saying you will not need to stop for fuel.
+C)
+I renamed the file to message_to_station_1 for the function runs from Io to Jupiter and Earth to Venus, and showed that there is only one message because the last instance of the message overwrites all previous instances.
+I then renamed the file to message_to_station_2 and ran the function from Earth to Pluto.
+
+Problem 5:
+A)
+I made a new copy of the function named planet_tour_updates2.
+I added this section of code to optimize the distance between inputs:
+    space_distances_date1 = np.genfromtxt( "solar_system_date_1.dat", comments = "#" )
+    space_distances_date2 = np.genfromtxt( "solar_system_date_2.dat", comments = "#" )
+    space_distances_date3 = np.genfromtxt( "solar_system_date_3.dat", comments = "#" )
+    
+    start_body_i = planets_and_moons.index(start_location)
+    destination_body_i = planets_and_moons.index(destination_location)
+    
+    ideal_date = space_distances_date1[destination_body_i,start_body_i]
+    day = 1
+    
+    if ((space_distances_date2[destination_body_i,start_body_i]) < ideal_date):
+        ideal_date = space_distances_date2[destination_body_i,start_body_i]
+        day = 2
+    if ((space_distances_date3[destination_body_i,start_body_i]) < ideal_date):
+        ideal_date = space_distances_date3[destination_body_i,start_body_i]
+        day = 3
+        
+    distance = ideal_date
+    print("The shortest distance between your start and end points are", distance, "AU. This shortest distance occurs on day", day, ".")
+B)
+To be able to specify the number of decimal places to which the fueling distances were outputted, I had to change up a couple of weird things in my code.
+I updated this section of code:
+    if number_of_stops>0:
+        stop = []
+        for i in range(int(number_of_stops)):
+            stop.append(str(.65*(i+1)))
+
+        f = open('message_to_stations_3.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will need to encounter stations for refueling at ')
+        if number_of_stops>1:
+            for i in range(len(stop)-1):
+                x = float(stop[i])
+                f.write('%.4f'%x+' AU, ')
+            x2 = float(stop[-1])
+            f.write('and ' + '%.4f'%x2 + ' AU.')
+        else:
+            x3 = float(stop[0])
+            f.write('%.4f'%x3 + ' AU.') 
+I had to create the variables x,x2, and x3 because I couldnt use the %.4f function on a string, and this was the easiest way I could convert the index values to float.
+C)
+I changed my file name: f = open('message_to_stations_3.txt', 'w') and then ran the function planet_tour_update2 from Earth to Neptune to get this output:
+The shortest distance between your start and end points are 28.8610 AU. This shortest distance occurs on day 3 .
+It'll take 3 Earth years, 107 Earth days, 13.0 Earth hours 0.0 Earth minutes from Earth to Neptune
+You will have to stop for fuel 44.0 times.
+
+Problem 6:
+A)
+To ask the user if they wanted to do a tour, I began the function like this:
+    tour = ""
+    while tour not in ("Yes", "No", "Y", "N"):
+        tour = input("Do you want to do a tour? Yes/No or Y/N")
+        if (tour == "Yes" or tour == "Y"):
+            print("Hi")
+        elif (tour == "No" or tour == "N"):
+            planet_tour_update2(start_location,destination_location)
+        else:
+            print("Please enter Yes/No or Y/N")
+I used print("Hi") as a placeholder because I wasn't sure how to solve that part of the problem yet.
+Calling my previous planet_tours function inside my grand_tour function allows for an easy way to print all the required outputs without the additional stops.
+A1) 
+If the user replies No or N, the planet_tours_update2 function is called and all the required outputs are given.
+A2)
+To check for all dates what possible stops could be, I wrote the following code:
+            #OPTION 1 STOP FOR USER
+            temp_min1 = space_distances_date1[start_body_i, 0]
+            for i in space_distances_date1[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min1:
+                    temp_min1 = i
+            list1 = list(space_distances_date1[start_body_i ,: ])
+            stop = list1.index(temp_min1) #index location of temp_min in the row
+            stop_day_1 = planets_and_moons[stop] #actual planet name of the stop
+            total_distance1 = temp_min1+distance1 #distance to final destination + distance to the extra stop
+            refuel_stops1 = total_distance1//.65
+            print("On day 1, you can stop at ", stop_day_1, ". This will be an extra %.4f"%temp_min1, " AU for a total of %.4f"%total_distance1," AU. You will have a total of ", refuel_stops1, " refueling stops.", sep = "")
+            
+            
+            #OPTION 2 STOP FOR USER
+            temp_min2 = space_distances_date2[start_body_i, 0]
+            for i in space_distances_date2[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min2:
+                    temp_min2 = i
+            list2 = list(space_distances_date2[start_body_i ,: ])
+            stop2 = list2.index(temp_min2)
+            stop_day_2 = planets_and_moons[stop2]
+            print(stop_day_2)
+            total_distance2 = temp_min2+distance2
+            refuel_stops2 = total_distance2//.65
+            print("\nOn day 2, you can stop at ", stop_day_2, ". This will be an extra %.4f"%temp_min2, " AU for a total of %.4f"%total_distance2," AU. You will have a total of ", refuel_stops2, " refueling stops.", sep = "")
+                  
+            #OPTION 3 STOP FOR USER
+            temp_min3 = space_distances_date3[start_body_i, 0]
+            for i in space_distances_date3[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min3:
+                    temp_min3 = i
+            list3 = list(space_distances_date3[start_body_i ,: ])
+            stop3 = list3.index(temp_min3)
+            stop_day_3 = planets_and_moons[stop3]        
+            total_distance3 = temp_min3+distance3
+            refuel_stops3 = total_distance3//.65
+            print("\nOn day 3, you can stop at ", stop_day_3, ". This will be an extra %.4f"%temp_min3, " AU for a total of %.4f"%total_distance3," AU. You will have a total of ", refuel_stops3, " refueling stops.", sep = "")
+This part of the code was honestly a bit tricky for me and took me a lot of time only because there was so many variables I had to keep track of.
+It took me a bit to figure out how to find the index value of the column where the minimum distance was, and then translate that into the actual name of a planet.
+This code gave the following output:
+Do you want to do a tour? Yes/No or Y/NY
+On day 1, you can stop at Mercury. This will be an extra 1.3000 AU for a total of 5.4647 AU. You will have a total of 8.0 refueling stops.
+
+On day 2, you can stop at Mercury. This will be an extra 1.5693 AU for a total of 6.0716 AU. You will have a total of 9.0 refueling stops.
+
+On day 3, you can stop at Venus. This will be an extra 0.9850 AU for a total of 5.2817 AU. You will have a total of 8.0 refueling stops.
+
+*****OUT: Feb 26 22:39:56 EST 2022
+
+*****IN: March 1 23:30:24 EST 2022
+
+Problem 1:
+I started off the midterm by first downloading all of the necessary documents from files and making a new folder under my homework tab called midterm_arianamihandoost here:
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost
+I moved all the files for the midterm into that folder.
+I then imported numpy as np and matplotlib.pyplot as plt
+
+Problem 2:
+To keep track of where the user wants to travel to and from, I used 2 inputs:
+start_location = input("Where are you traveling from?")
+destination_location = input("Where are you traveling to?")
+I then made a list of all the possible locations that they are allowed to input:
+planets_and_moons = ['Mercury', 'Venus', 'Earth', 'Moon', 'Ceres', 'Mars', 'Jupiter' , 'Io', 'Europa', 'Saturn', 'Titan', 'Neptune', 'Pluto', 'Charon']
+I had a pretty good understanding of how to do this problem, however, I still kept running into a small error. 
+Before reading the bonus question I still had full intention of making sure my code would reprompt the user to re-enter either of the inputs if they were repeatedly invalid.
+I came up with the following code:
+
+if start_location and destination_location in planets_and_moons:
+    print("Great! The code will proceed.")
+elif start_location or destination_location not in planets_and_moons:
+    #should first one be if or while
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+However, these were the outcomes I noted.
+    
+#if the first input isnt valid, but the second one is, it still proceeds
+#if the first input is valid, but the second one isnt, the code catches it like it should
+#if both inputs are invalid, the code catches it
+#if both inputs are valid, the code disregards the loops like it should
+
+After leaving to ponder for a bit, I eventually fixed this by removing the "and" and writing the code like this instead:
+if start_location in planets_and_moons:
+    if destination_location in planets_and_moons:
+        print("Great! The code will proceed.")
+
+elif start_location or destination_location not in planets_and_moons:
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+Problem 3:
+A)
+To read the data, I did the following:
+space_distances_date1 = np.genfromtxt( "solar_system_date_1.dat", comments = "#" )
+B)
+To assign index values to the inputs that the user gave, I used the .index() function:
+start_body_i = planets_and_moons.index(start_location)
+destination_body_i = planets_and_moons.index(destination_location)
+C)
+Then, to call upon these index values in the solar_system_date_1 array of values, I did the following:
+distance = space_distances_date1[destination_body_i,start_body_i]
+print("The distance between your start and end points are", distance, "AU.")
+I got this output:
+The distance between your start and end points are 0.0029 AU.
+D)
+To calculate all of the times, I used the following loops/operations:
+avg_time = distance/(.001)
+Earth_Hours = distance/(.001)
+
+Earth_Years = 0
+while Earth_Hours > 8760:
+    Earth_Years += 1
+    Earth_Hours -= 8760
+
+Earth_Days = 0
+while Earth_Hours > 24:
+    Earth_Days += 1
+    Earth_Hours -= 24
+    
+Earth_Minutes = np.ceil((Earth_Hours*60) % 60)
+Earth_Hours = np.floor(Earth_Hours)
+
+print("It'll take", Earth_Years, "Earth years,", Earth_Days, "Earth days,", Earth_Hours, "Earth hours", Earth_Minutes, "Earth minutes from", start_location, "to", destination_location)
+I got the following output: 
+It'll take 0 Earth years, 0 Earth days, 2.0 Earth hours 54.0 Earth minutes from Jupiter to Io.
+E)
+To turn the code into a function, I made a new .py file named midterm_functions.py under C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost\midterm_functions.py
+I changed some things, such as removing the first "Great, the code will proceed." 
+I also removed the input prompts, since they are built into calling the function.
+I then called the function:
+from midterm_functions import planet_tour
+planet_tour('Earth', 'Mars')
+And got this output:
+Great! The code will proceed.
+The distance between your start and end points are 2.113 AU.
+It'll take 0 Earth years, 88 Earth days, 1.0 Earth hours 0.0 Earth minutes from Earth to Mars
+
+Problem 4:
+A)
+To tally the amount of fuel stops would need to be taken, I added the following code to the function:
+number_of_stops = np.floor(distance/.65)
+print("You will have to stop for fuel", number_of_stops, "times.")
+For Earth to Mars, I got an output of 4 stops.
+B) 
+I updated the function with this section of code:
+    if (distance < .65):
+        numbers_of_stops = 0
+    else:
+        number_of_stops = np.ceil(distance/.65)
+         
+    if number_of_stops>0:
+        stop = []
+        for i in range(int(number_of_stops)):
+            stop.append(str(.65*(i+1)))
+
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will need to encounter stations for refueling at ')
+        if number_of_stops>1:
+            for i in range(len(stop)-1):
+                f.write(stop[i]+' AU, ')
+            f.write('and ' + stop[-1] + ' AU.')
+        else:
+            f.write(stop[0] + ' AU.') 
+    else:
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will not need to stop for fuel.')
+I append each interval at which a stop will be necessary to a list, turning the number into a string before appending it.
+I then open the file and wrote the initial statement.
+After the initial statement, the for loop appends each distance with a comma and units up until the last distance.
+The next line then appends the last distance with an 'and' and a period instead of a comma.
+If the distance of the trip is less than .65 AU, a message will be printed saying you will not need to stop for fuel.
+C)
+I renamed the file to message_to_station_1 for the function runs from Io to Jupiter and Earth to Venus, and showed that there is only one message because the last instance of the message overwrites all previous instances.
+I then renamed the file to message_to_station_2 and ran the function from Earth to Pluto.
+
+Problem 5:
+A)
+I made a new copy of the function named planet_tour_updates2.
+I added this section of code to optimize the distance between inputs:
+    space_distances_date1 = np.genfromtxt( "solar_system_date_1.dat", comments = "#" )
+    space_distances_date2 = np.genfromtxt( "solar_system_date_2.dat", comments = "#" )
+    space_distances_date3 = np.genfromtxt( "solar_system_date_3.dat", comments = "#" )
+    
+    start_body_i = planets_and_moons.index(start_location)
+    destination_body_i = planets_and_moons.index(destination_location)
+    
+    ideal_date = space_distances_date1[destination_body_i,start_body_i]
+    day = 1
+    
+    if ((space_distances_date2[destination_body_i,start_body_i]) < ideal_date):
+        ideal_date = space_distances_date2[destination_body_i,start_body_i]
+        day = 2
+    if ((space_distances_date3[destination_body_i,start_body_i]) < ideal_date):
+        ideal_date = space_distances_date3[destination_body_i,start_body_i]
+        day = 3
+        
+    distance = ideal_date
+    print("The shortest distance between your start and end points are", distance, "AU. This shortest distance occurs on day", day, ".")
+B)
+To be able to specify the number of decimal places to which the fueling distances were outputted, I had to change up a couple of weird things in my code.
+I updated this section of code:
+    if number_of_stops>0:
+        stop = []
+        for i in range(int(number_of_stops)):
+            stop.append(str(.65*(i+1)))
+
+        f = open('message_to_stations_3.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will need to encounter stations for refueling at ')
+        if number_of_stops>1:
+            for i in range(len(stop)-1):
+                x = float(stop[i])
+                f.write('%.4f'%x+' AU, ')
+            x2 = float(stop[-1])
+            f.write('and ' + '%.4f'%x2 + ' AU.')
+        else:
+            x3 = float(stop[0])
+            f.write('%.4f'%x3 + ' AU.') 
+I had to create the variables x,x2, and x3 because I couldnt use the %.4f function on a string, and this was the easiest way I could convert the index values to float.
+C)
+I changed my file name: f = open('message_to_stations_3.txt', 'w') and then ran the function planet_tour_update2 from Earth to Neptune to get this output:
+The shortest distance between your start and end points are 28.8610 AU. This shortest distance occurs on day 3 .
+It'll take 3 Earth years, 107 Earth days, 13.0 Earth hours 0.0 Earth minutes from Earth to Neptune
+You will have to stop for fuel 44.0 times.
+
+Problem 6:
+6A)
+To ask the user if they wanted to do a tour, I began the function like this:
+    tour = ""
+    while tour not in ("Yes", "No", "Y", "N"):
+        tour = input("Do you want to do a tour? Yes/No or Y/N")
+        if (tour == "Yes" or tour == "Y"):
+            print("Hi")
+        elif (tour == "No" or tour == "N"):
+            planet_tour_update2(start_location,destination_location)
+        else:
+            print("Please enter Yes/No or Y/N")
+I used print("Hi") as a placeholder because I wasn't sure how to solve that part of the problem yet.
+Calling my previous planet_tours function inside my grand_tour function allows for an easy way to print all the required outputs without the additional stops.
+
+6A1) 
+If the user replies No or N, the planet_tours_update2 function is called and all the required outputs are given.
+
+6A2)
+To check for all dates what possible stops could be, I wrote the following code:
+            #OPTION 1 STOP FOR USER
+            temp_min1 = space_distances_date1[start_body_i, 0]
+            for i in space_distances_date1[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min1:
+                    temp_min1 = i
+            list1 = list(space_distances_date1[start_body_i ,: ])
+            stop = list1.index(temp_min1) #index location of temp_min in the row
+            stop_day_1 = planets_and_moons[stop] #actual planet name of the stop
+            total_distance1 = temp_min1+distance1 #distance to final destination + distance to the extra stop
+            refuel_stops1 = total_distance1//.65
+            print("On day 1, you can stop at ", stop_day_1, ". This will be an extra %.4f"%temp_min1, " AU for a total of %.4f"%total_distance1," AU. You will have a total of ", refuel_stops1, " refueling stops.", sep = "")
+            
+            
+            #OPTION 2 STOP FOR USER
+            temp_min2 = space_distances_date2[start_body_i, 0]
+            for i in space_distances_date2[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min2:
+                    temp_min2 = i
+            list2 = list(space_distances_date2[start_body_i ,: ])
+            stop2 = list2.index(temp_min2)
+            stop_day_2 = planets_and_moons[stop2]
+            print(stop_day_2)
+            total_distance2 = temp_min2+distance2
+            refuel_stops2 = total_distance2//.65
+            print("\nOn day 2, you can stop at ", stop_day_2, ". This will be an extra %.4f"%temp_min2, " AU for a total of %.4f"%total_distance2," AU. You will have a total of ", refuel_stops2, " refueling stops.", sep = "")
+                  
+            #OPTION 3 STOP FOR USER
+            temp_min3 = space_distances_date3[start_body_i, 0]
+            for i in space_distances_date3[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min3:
+                    temp_min3 = i
+            list3 = list(space_distances_date3[start_body_i ,: ])
+            stop3 = list3.index(temp_min3)
+            stop_day_3 = planets_and_moons[stop3]        
+            total_distance3 = temp_min3+distance3
+            refuel_stops3 = total_distance3//.65
+            print("\nOn day 3, you can stop at ", stop_day_3, ". This will be an extra %.4f"%temp_min3, " AU for a total of %.4f"%total_distance3," AU. You will have a total of ", refuel_stops3, " refueling stops.", sep = "")
+This part of the code was honestly a bit tricky for me and took me a lot of time only because there was so many variables I had to keep track of.
+It took me a bit to figure out how to find the index value of the column where the minimum distance was, and then translate that into the actual name of a planet.
+This code gave the following output:
+Do you want to do a tour? Yes/No or Y/NY
+On day 1, you can stop at Mercury. This will be an extra 1.3000 AU for a total of 5.4647 AU. You will have a total of 8.0 refueling stops.
+
+On day 2, you can stop at Mercury. This will be an extra 1.5693 AU for a total of 6.0716 AU. You will have a total of 9.0 refueling stops.
+
+On day 3, you can stop at Venus. This will be an extra 0.9850 AU for a total of 5.2817 AU. You will have a total of 8.0 refueling stops.
+
+6B)
+I ran the updated function from Mars to Ceres. I got this output:
+Do you want to do a tour? Yes/No or Y/NY
+On day 1, you can stop at Mercury. This will be an extra 1.3000 AU for a total of 5.4647 AU. You will have a total of 8.0 refueling stops.
+
+On day 2, you can stop at Mercury. This will be an extra 1.5693 AU for a total of 6.0716 AU. You will have a total of 9.0 refueling stops.
+
+On day 3, you can stop at Venus. This will be an extra 0.9850 AU for a total of 5.2817 AU. You will have a total of 8.0 refueling stops.
+
+6C)
+This portion of the code took me a very long time. I wrote the following code:
+stops_for_date = {} #Creates an empty dictionary to organize the stops and their respective distances
+
+            if (stop_day_1 != stop_day_2 and stop_day_1 != stop_day_3 and stop_day_2 != stop_day_3):
+                stops_for_date[stop_day_1] = "%.4f"%total_distance1   #If no 2 stops are the same, add the keys and their values normally
+                stops_for_date[stop_day_2] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3] = "%.4f"%total_distance3
+            elif (stop_day_1 == stop_day_2 and stop_day_1 != stop_day_3 and stop_day_2 != stop_day_3):
+                stops_for_date[stop_day_1 + "_1"] = "%.4f"%total_distance1   #If stop 1 and stop 2 are the same and no other stops are the same, label them _1 and _2
+                stops_for_date[stop_day_2 + "_2"] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3] = "%.4f"%total_distance3
+            elif (stop_day_2 == stop_day_3 and stop_day_1 != stop_day_3 and stop_day_2 != stop_day_1):
+                stops_for_date[stop_day_1] = "%.4f"%total_distance1      #If stop 2 and stop 3 are the same and no other stops are the same, label them _1 and _2
+                stops_for_date[stop_day_2 + "_1"] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3 + "_2"] = "%.4f"%total_distance3
+            elif (stop_day_3 == stop_day_1 and stop_day_1 != stop_day_2 and stop_day_2 != stop_day_3):
+                stops_for_date[stop_day_1 + "_1"] = "%.4f"%total_distance1   #If stop 1 and stop 3 are the same and no other stops are the same, label them _1 and _2
+                stops_for_date[stop_day_2] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3 + "_2"] = "%.4f"%total_distance3
+            elif(stop_day_1 == stop_day_2 and stop_day_1 == stop_day_3 and stop_day_2 == stop_day_3):
+                stops_for_date[stop_day_1 + "_1"] = "%.4f"%total_distance1   #If all 3 stops are duplicates label them _1, _2, and _3
+                stops_for_date[stop_day_2 + "_2"] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3 + "_3"] = "%.4f"%total_distance3
+
+            #If I didn't do these name changes, and, for example, stop_day_2 == stop_day 3, then stop_day_2 and its associated value would be replaced by stop_day_3 since they have the same value and all values in dictionaries must be unique
+            
+            option = input("What stop would you like to travel to?")
+            key_list = list(stops_for_date.keys())
+            value_list = list(stops_for_date.values())
+            
+            if (option.upper()+ "_1" == key_list[0].upper()):  
+		#if the user's input has a duplicate identified by _1 in the dictionary's keys, sort through only the duplicate keys find the lowest value and its associated key
+                lowest_val = 50000.0
+                lowest_key = ""
+                for key,value in stops_for_date.items():
+                    if "_" in key:
+                        if float(value) < lowest_val:
+                            lowest_key = key
+                            lowest_val = float(value)
+                ideal_day = list(stops_for_date.keys()).index(lowest_key)+1
+                print("The ideal date for you to travel is date", ideal_day) 
+                
+            elif (option.upper()+ "_1" == key_list[1].upper() or option.upper()+ "_2" == key_list[1].upper() and "_" in key_list[1]):
+		#if the user's input has a duplicate identified by _1 or _2 in the dictionary's keys, sort through only the duplicate keys find the lowest value and its associated key
+                lowest_val = 50000.0
+                lowest_key = ""
+                for key,value in stops_for_date.items():
+                    if "_" in key:
+                        if float(value) < lowest_val:
+                            lowest_key = key
+                            lowest_val = float(value)
+                ideal_day = list(stops_for_date.keys()).index(lowest_key)+1
+                print("The ideal date for you to travel is date", ideal_day) 
+                
+            elif (option.upper()+ "_2" == key_list[2].upper() or option.upper()+ "_3" == key_list[1].upper() and "_" in key_list[2]):
+		#if the user's input has a duplicate identified by _1 or _3 in the dictionary's keys, sort through only the duplicate keys find the lowest value and its associated key
+                lowest_val = 50000.0
+                lowest_key = ""
+                for key,value in stops_for_date.items():
+                    if "_" in key:
+                        if float(value) < lowest_val:
+                            lowest_key = key
+                            lowest_val = float(value)
+                ideal_day = list(stops_for_date.keys()).index(lowest_key)+1
+                print("The ideal date for you to travel is date", ideal_day)
+                
+            else:
+                ideal_day = list(stops_for_date.keys()).index(option.capitalize())+1
+                lowest_val = stops_for_date[option.capitalize()]
+
+Thus, the code only presents the ideal day if there is a duplicate key. Otherwise, there is only one possible option, so the ideal day is the only day available, and that is what the code will proceed with.
+
+6C)
+I added the final code for the message: 
+            trip_distance = float(lowest_val)
+            number_of_stops = trip_distance//0.65
+            single_day = 650/24 # = 27.083
+            distance_to_refuel = 0.6500
+
+            if number_of_stops > 0:
+                f = open('message_to_stations_4.txt', 'w')
+                f.write('############ Refueling Information ##############\n')
+                f.write('############\n\n')
+                f.write('########## Starting trip from ' + start_location + ' to ' + destination_location + ' on date ' + str(ideal_day) + ' #########\n' )
+                for i in range(int(number_of_stops)):
+                    f.write('######### Will refuel on date ' + str(ideal_day) + ' + ' + '%.2f'%(single_day*(i+1)) + ' days at location ' + '%.4f'%(distance_to_refuel*(i+1)) + ' AU\n\n')
+            else:
+                print("No refueling stops needed!")
+This prints the refueling message after accounting for the distance from the extra stop.
+
+*****OUT: March 2 1:05:17 EST 2022
+
+*****IN: March 2 22:04:20 EST 2022
+
+Problem 1:
+I started off the midterm by first downloading all of the necessary documents from files and making a new folder under my homework tab called midterm_arianamihandoost here:
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost
+I moved all the files for the midterm into that folder.
+I then imported numpy as np and matplotlib.pyplot as plt
+
+Problem 2:
+To keep track of where the user wants to travel to and from, I used 2 inputs:
+start_location = input("Where are you traveling from?")
+destination_location = input("Where are you traveling to?")
+I then made a list of all the possible locations that they are allowed to input:
+planets_and_moons = ['Mercury', 'Venus', 'Earth', 'Moon', 'Ceres', 'Mars', 'Jupiter' , 'Io', 'Europa', 'Saturn', 'Titan', 'Neptune', 'Pluto', 'Charon']
+I had a pretty good understanding of how to do this problem, however, I still kept running into a small error. 
+Before reading the bonus question I still had full intention of making sure my code would reprompt the user to re-enter either of the inputs if they were repeatedly invalid.
+I came up with the following code:
+
+if start_location and destination_location in planets_and_moons:
+    print("Great! The code will proceed.")
+elif start_location or destination_location not in planets_and_moons:
+    #should first one be if or while
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+However, these were the outcomes I noted.
+    
+#if the first input isnt valid, but the second one is, it still proceeds
+#if the first input is valid, but the second one isnt, the code catches it like it should
+#if both inputs are invalid, the code catches it
+#if both inputs are valid, the code disregards the loops like it should
+
+After leaving to ponder for a bit, I eventually fixed this by removing the "and" and writing the code like this instead:
+if start_location in planets_and_moons:
+    if destination_location in planets_and_moons:
+        print("Great! The code will proceed.")
+
+elif start_location or destination_location not in planets_and_moons:
+    while start_location not in planets_and_moons:
+        print("You did not select a valid starting point.")
+        print(planets_and_moons)
+        start_location = input("Please select a starting point from the above list.")
+    while destination_location not in planets_and_moons:
+        print("You did not select a valid destination.")
+        print(planets_and_moons)
+        destination_location = input("Please select a destination from the above list.")
+    print("Great! The code will proceed.")
+
+Problem 3:
+A)
+To read the data, I did the following:
+space_distances_date1 = np.genfromtxt( "solar_system_date_1.dat", comments = "#" )
+B)
+To assign index values to the inputs that the user gave, I used the .index() function:
+start_body_i = planets_and_moons.index(start_location)
+destination_body_i = planets_and_moons.index(destination_location)
+C)
+Then, to call upon these index values in the solar_system_date_1 array of values, I did the following:
+distance = space_distances_date1[destination_body_i,start_body_i]
+print("The distance between your start and end points are", distance, "AU.")
+I got this output:
+The distance between your start and end points are 0.0029 AU.
+D)
+To calculate all of the times, I used the following loops/operations:
+avg_time = distance/(.001)
+Earth_Hours = distance/(.001)
+
+Earth_Years = 0
+while Earth_Hours > 8760:
+    Earth_Years += 1
+    Earth_Hours -= 8760
+
+Earth_Days = 0
+while Earth_Hours > 24:
+    Earth_Days += 1
+    Earth_Hours -= 24
+    
+Earth_Minutes = np.ceil((Earth_Hours*60) % 60)
+Earth_Hours = np.floor(Earth_Hours)
+
+print("It'll take", Earth_Years, "Earth years,", Earth_Days, "Earth days,", Earth_Hours, "Earth hours", Earth_Minutes, "Earth minutes from", start_location, "to", destination_location)
+I got the following output: 
+It'll take 0 Earth years, 0 Earth days, 2.0 Earth hours 54.0 Earth minutes from Jupiter to Io.
+E)
+To turn the code into a function, I made a new .py file named midterm_functions.py under C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost\midterm_functions.py
+I changed some things, such as removing the first "Great, the code will proceed." 
+I also removed the input prompts, since they are built into calling the function.
+I then called the function:
+from midterm_functions import planet_tour
+planet_tour('Earth', 'Mars')
+And got this output:
+Great! The code will proceed.
+The distance between your start and end points are 2.113 AU.
+It'll take 0 Earth years, 88 Earth days, 1.0 Earth hours 0.0 Earth minutes from Earth to Mars
+
+Problem 4:
+A)
+To tally the amount of fuel stops would need to be taken, I added the following code to the function:
+number_of_stops = np.floor(distance/.65)
+print("You will have to stop for fuel", number_of_stops, "times.")
+For Earth to Mars, I got an output of 4 stops.
+B) 
+I updated the function with this section of code:
+    if (distance < .65):
+        numbers_of_stops = 0
+    else:
+        number_of_stops = np.ceil(distance/.65)
+         
+    if number_of_stops>0:
+        stop = []
+        for i in range(int(number_of_stops)):
+            stop.append(str(.65*(i+1)))
+
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will need to encounter stations for refueling at ')
+        if number_of_stops>1:
+            for i in range(len(stop)-1):
+                f.write(stop[i]+' AU, ')
+            f.write('and ' + stop[-1] + ' AU.')
+        else:
+            f.write(stop[0] + ' AU.') 
+    else:
+        f = open('message_to_stations.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will not need to stop for fuel.')
+I append each interval at which a stop will be necessary to a list, turning the number into a string before appending it.
+I then open the file and wrote the initial statement.
+After the initial statement, the for loop appends each distance with a comma and units up until the last distance.
+The next line then appends the last distance with an 'and' and a period instead of a comma.
+If the distance of the trip is less than .65 AU, a message will be printed saying you will not need to stop for fuel.
+C)
+I renamed the file to message_to_station_1 for the function runs from Io to Jupiter and Earth to Venus, and showed that there is only one message because the last instance of the message overwrites all previous instances.
+I then renamed the file to message_to_station_2 and ran the function from Earth to Pluto.
+
+Problem 5:
+A)
+I made a new copy of the function named planet_tour_updates2.
+I added this section of code to optimize the distance between inputs:
+    space_distances_date1 = np.genfromtxt( "solar_system_date_1.dat", comments = "#" )
+    space_distances_date2 = np.genfromtxt( "solar_system_date_2.dat", comments = "#" )
+    space_distances_date3 = np.genfromtxt( "solar_system_date_3.dat", comments = "#" )
+    
+    start_body_i = planets_and_moons.index(start_location)
+    destination_body_i = planets_and_moons.index(destination_location)
+    
+    ideal_date = space_distances_date1[destination_body_i,start_body_i]
+    day = 1
+    
+    if ((space_distances_date2[destination_body_i,start_body_i]) < ideal_date):
+        ideal_date = space_distances_date2[destination_body_i,start_body_i]
+        day = 2
+    if ((space_distances_date3[destination_body_i,start_body_i]) < ideal_date):
+        ideal_date = space_distances_date3[destination_body_i,start_body_i]
+        day = 3
+        
+    distance = ideal_date
+    print("The shortest distance between your start and end points are", distance, "AU. This shortest distance occurs on day", day, ".")
+B)
+To be able to specify the number of decimal places to which the fueling distances were outputted, I had to change up a couple of weird things in my code.
+I updated this section of code:
+    if number_of_stops>0:
+        stop = []
+        for i in range(int(number_of_stops)):
+            stop.append(str(.65*(i+1)))
+
+        f = open('message_to_stations_3.txt', 'w')
+        f.write('My trip starts at ' + start_location + ' and ends at ' + destination_location + '. I will need to encounter stations for refueling at ')
+        if number_of_stops>1:
+            for i in range(len(stop)-1):
+                x = float(stop[i])
+                f.write('%.4f'%x+' AU, ')
+            x2 = float(stop[-1])
+            f.write('and ' + '%.4f'%x2 + ' AU.')
+        else:
+            x3 = float(stop[0])
+            f.write('%.4f'%x3 + ' AU.') 
+I had to create the variables x,x2, and x3 because I couldnt use the %.4f function on a string, and this was the easiest way I could convert the index values to float.
+C)
+I changed my file name: f = open('message_to_stations_3.txt', 'w') and then ran the function planet_tour_update2 from Earth to Neptune to get this output:
+The shortest distance between your start and end points are 28.8610 AU. This shortest distance occurs on day 3 .
+It'll take 3 Earth years, 107 Earth days, 13.0 Earth hours 0.0 Earth minutes from Earth to Neptune
+You will have to stop for fuel 44.0 times.
+
+Problem 6:
+6A)
+To ask the user if they wanted to do a tour, I began the function like this:
+    tour = ""
+    while tour not in ("Yes", "No", "Y", "N"):
+        tour = input("Do you want to do a tour? Yes/No or Y/N")
+        if (tour == "Yes" or tour == "Y"):
+            print("Hi")
+        elif (tour == "No" or tour == "N"):
+            planet_tour_update2(start_location,destination_location)
+        else:
+            print("Please enter Yes/No or Y/N")
+I used print("Hi") as a placeholder because I wasn't sure how to solve that part of the problem yet.
+Calling my previous planet_tours function inside my grand_tour function allows for an easy way to print all the required outputs without the additional stops.
+
+6A1) 
+If the user replies No or N, the planet_tours_update2 function is called and all the required outputs are given.
+
+6A2)
+To check for all dates what possible stops could be, I wrote the following code:
+            #OPTION 1 STOP FOR USER
+            temp_min1 = space_distances_date1[start_body_i, 0]
+            for i in space_distances_date1[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min1:
+                    temp_min1 = i
+            list1 = list(space_distances_date1[start_body_i ,: ])
+            stop = list1.index(temp_min1) #index location of temp_min in the row
+            stop_day_1 = planets_and_moons[stop] #actual planet name of the stop
+            total_distance1 = temp_min1+distance1 #distance to final destination + distance to the extra stop
+            refuel_stops1 = total_distance1//.65
+            print("On day 1, you can stop at ", stop_day_1, ". This will be an extra %.4f"%temp_min1, " AU for a total of %.4f"%total_distance1," AU. You will have a total of ", refuel_stops1, " refueling stops.", sep = "")
+            
+            
+            #OPTION 2 STOP FOR USER
+            temp_min2 = space_distances_date2[start_body_i, 0]
+            for i in space_distances_date2[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min2:
+                    temp_min2 = i
+            list2 = list(space_distances_date2[start_body_i ,: ])
+            stop2 = list2.index(temp_min2)
+            stop_day_2 = planets_and_moons[stop2]
+            print(stop_day_2)
+            total_distance2 = temp_min2+distance2
+            refuel_stops2 = total_distance2//.65
+            print("\nOn day 2, you can stop at ", stop_day_2, ". This will be an extra %.4f"%temp_min2, " AU for a total of %.4f"%total_distance2," AU. You will have a total of ", refuel_stops2, " refueling stops.", sep = "")
+                  
+            #OPTION 3 STOP FOR USER
+            temp_min3 = space_distances_date3[start_body_i, 0]
+            for i in space_distances_date3[start_body_i ,: ]:
+                if i == 0:
+                    continue
+                if i < temp_min3:
+                    temp_min3 = i
+            list3 = list(space_distances_date3[start_body_i ,: ])
+            stop3 = list3.index(temp_min3)
+            stop_day_3 = planets_and_moons[stop3]        
+            total_distance3 = temp_min3+distance3
+            refuel_stops3 = total_distance3//.65
+            print("\nOn day 3, you can stop at ", stop_day_3, ". This will be an extra %.4f"%temp_min3, " AU for a total of %.4f"%total_distance3," AU. You will have a total of ", refuel_stops3, " refueling stops.", sep = "")
+This part of the code was honestly a bit tricky for me and took me a lot of time only because there was so many variables I had to keep track of.
+It took me a bit to figure out how to find the index value of the column where the minimum distance was, and then translate that into the actual name of a planet.
+This code gave the following output:
+Do you want to do a tour? Yes/No or Y/NY
+On day 1, you can stop at Mercury. This will be an extra 1.3000 AU for a total of 5.4647 AU. You will have a total of 8.0 refueling stops.
+
+On day 2, you can stop at Mercury. This will be an extra 1.5693 AU for a total of 6.0716 AU. You will have a total of 9.0 refueling stops.
+
+On day 3, you can stop at Venus. This will be an extra 0.9850 AU for a total of 5.2817 AU. You will have a total of 8.0 refueling stops.
+
+6B)
+I ran the updated function from Mars to Ceres. I got this output:
+Do you want to do a tour? Yes/No or Y/NY
+On day 1, you can stop at Mercury. This will be an extra 1.3000 AU for a total of 5.4647 AU. You will have a total of 8.0 refueling stops.
+
+On day 2, you can stop at Mercury. This will be an extra 1.5693 AU for a total of 6.0716 AU. You will have a total of 9.0 refueling stops.
+
+On day 3, you can stop at Venus. This will be an extra 0.9850 AU for a total of 5.2817 AU. You will have a total of 8.0 refueling stops.
+
+6C)
+This portion of the code took me a very long time. I wrote the following code:
+stops_for_date = {} #Creates an empty dictionary to organize the stops and their respective distances
+
+            if (stop_day_1 != stop_day_2 and stop_day_1 != stop_day_3 and stop_day_2 != stop_day_3):
+                stops_for_date[stop_day_1] = "%.4f"%total_distance1   #If no 2 stops are the same, add the keys and their values normally
+                stops_for_date[stop_day_2] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3] = "%.4f"%total_distance3
+            elif (stop_day_1 == stop_day_2 and stop_day_1 != stop_day_3 and stop_day_2 != stop_day_3):
+                stops_for_date[stop_day_1 + "_1"] = "%.4f"%total_distance1   #If stop 1 and stop 2 are the same and no other stops are the same, label them _1 and _2
+                stops_for_date[stop_day_2 + "_2"] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3] = "%.4f"%total_distance3
+            elif (stop_day_2 == stop_day_3 and stop_day_1 != stop_day_3 and stop_day_2 != stop_day_1):
+                stops_for_date[stop_day_1] = "%.4f"%total_distance1      #If stop 2 and stop 3 are the same and no other stops are the same, label them _1 and _2
+                stops_for_date[stop_day_2 + "_1"] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3 + "_2"] = "%.4f"%total_distance3
+            elif (stop_day_3 == stop_day_1 and stop_day_1 != stop_day_2 and stop_day_2 != stop_day_3):
+                stops_for_date[stop_day_1 + "_1"] = "%.4f"%total_distance1   #If stop 1 and stop 3 are the same and no other stops are the same, label them _1 and _2
+                stops_for_date[stop_day_2] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3 + "_2"] = "%.4f"%total_distance3
+            elif(stop_day_1 == stop_day_2 and stop_day_1 == stop_day_3 and stop_day_2 == stop_day_3):
+                stops_for_date[stop_day_1 + "_1"] = "%.4f"%total_distance1   #If all 3 stops are duplicates label them _1, _2, and _3
+                stops_for_date[stop_day_2 + "_2"] = "%.4f"%total_distance2
+                stops_for_date[stop_day_3 + "_3"] = "%.4f"%total_distance3
+
+            #If I didn't do these name changes, and, for example, stop_day_2 == stop_day 3, then stop_day_2 and its associated value would be replaced by stop_day_3 since they have the same value and all values in dictionaries must be unique
+            
+            option = input("What stop would you like to travel to?")
+            key_list = list(stops_for_date.keys())
+            value_list = list(stops_for_date.values())
+            
+            if (option.upper()+ "_1" == key_list[0].upper()):  
+		#if the user's input has a duplicate identified by _1 in the dictionary's keys, sort through only the duplicate keys find the lowest value and its associated key
+                lowest_val = 50000.0
+                lowest_key = ""
+                for key,value in stops_for_date.items():
+                    if "_" in key:
+                        if float(value) < lowest_val:
+                            lowest_key = key
+                            lowest_val = float(value)
+                ideal_day = list(stops_for_date.keys()).index(lowest_key)+1
+                print("The ideal date for you to travel is date", ideal_day) 
+                
+            elif (option.upper()+ "_1" == key_list[1].upper() or option.upper()+ "_2" == key_list[1].upper() and "_" in key_list[1]):
+		#if the user's input has a duplicate identified by _1 or _2 in the dictionary's keys, sort through only the duplicate keys find the lowest value and its associated key
+                lowest_val = 50000.0
+                lowest_key = ""
+                for key,value in stops_for_date.items():
+                    if "_" in key:
+                        if float(value) < lowest_val:
+                            lowest_key = key
+                            lowest_val = float(value)
+                ideal_day = list(stops_for_date.keys()).index(lowest_key)+1
+                print("The ideal date for you to travel is date", ideal_day) 
+                
+            elif (option.upper()+ "_2" == key_list[2].upper() or option.upper()+ "_3" == key_list[1].upper() and "_" in key_list[2]):
+		#if the user's input has a duplicate identified by _1 or _3 in the dictionary's keys, sort through only the duplicate keys find the lowest value and its associated key
+                lowest_val = 50000.0
+                lowest_key = ""
+                for key,value in stops_for_date.items():
+                    if "_" in key:
+                        if float(value) < lowest_val:
+                            lowest_key = key
+                            lowest_val = float(value)
+                ideal_day = list(stops_for_date.keys()).index(lowest_key)+1
+                print("The ideal date for you to travel is date", ideal_day)
+                
+            else:
+                ideal_day = list(stops_for_date.keys()).index(option.capitalize())+1
+                lowest_val = stops_for_date[option.capitalize()]
+
+Thus, the code only presents the ideal day if there is a duplicate key. Otherwise, there is only one possible option, so the ideal day is the only day available, and that is what the code will proceed with.
+
+6C)
+I added the final code for the message: 
+            trip_distance = float(lowest_val)
+            number_of_stops = trip_distance//0.65
+            single_day = 650/24 # = 27.083
+            distance_to_refuel = 0.6500
+
+            if number_of_stops > 0:
+                f = open('message_to_stations_4.txt', 'w')
+                f.write('############ Refueling Information ##############\n')
+                f.write('############\n\n')
+                f.write('########## Starting trip from ' + start_location + ' to ' + destination_location + ' on date ' + str(ideal_day) + ' #########\n' )
+                for i in range(int(number_of_stops)):
+                    f.write('######### Will refuel on date ' + str(ideal_day) + ' + ' + '%.2f'%(single_day*(i+1)) + ' days at location ' + '%.4f'%(distance_to_refuel*(i+1)) + ' AU\n\n')
+            else:
+                print("No refueling stops needed!")
+This prints the refueling message after accounting for the distance from the extra stop.
+
+Problem 7:
+I committed all of the changes to my homework\Midterm_arianamihandoost file and pushed it to GitHub using the commit message "finalized midterm"
+I took a screenshot of this, named it Midterm_arianamihandoost_prob7_screenshot1 and saved it here: 
+C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\Midterm_arianamihandoost\Midterm_arianamihandoost_prob7_screenshot1
+To make the zip file, I will right click on my Midterm_arianamihandoost folder and click send to, choose a zip file, and cut the zip file and paste it to my handin folder.
+I will copy my log into the folder before doing this.
+
+*****OUT: March 2 22:12:47 EST 2022
+
+*****IN: March 14 16:46:04 EST 2022
+
+START HW8
+
+Problem 1: 
+I made a new folder named hw8_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw8_arianamihandoost
+I then opened jupyter notebook using the miniconda command prompt.
+I made a new python 3 jupyter notebook titled hw8_arianamihandoost at Desktop/classes/phz3150/myLocalPhzFolder/homework/hw8_arianamihandoost/hw8_arianamihandoost
+I wrote my name, date, and assignment number at the top using comments.
+
+Problem 2:
+I first copied the problem down in a markdown cell.
+I then made a new cell and started off with print("Problem 2:")
+I made a new hw8_support_funct.py file under Desktop/classes/phz3150/myLocalPhzFolder/homework/hw8_arianamihandoost/hw8_support_funct.py
+I wrote the following code for the function:
+def kepler_3rd(period):
+    """Takes as input the orbital period of a planet in years and returns the orbital distance of a 
+planet to the Sun, using the orbital information of Earth.
+    Input: period[years]
+    Output: orbital distance[meters]"""
+    import math
+    P1 = 365.25 #orbital period of earth in days
+    a1 = 1 #orbital distance of earth in AU
+    P2 = period
+    
+    a2 = math.sqrt((((a1)**3)*((P2)**2))/((P1)**2))
+    
+    return a2
+I suspect my math is wrong for this function somewhere so I'll have to ask for help on that, but for now I'll proceed.
+I imported the function into my main hw file using from hw8_support_funct import kepler_3rd
+I then wrote the following code to call upon the function for each planet's orbital period:
+planets = ["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"]
+periods = [87.96, 224.7, 686.97, 4332.82, 10775.6, 30687.15, 60190.03]
+distances = []
+actual_distances = [0.4,0.7, 1.524, 5.2, 9.6, 19.2, 30.1]
+
+for planet in range(len(planets)):
+    distances.append(kepler_3rd(periods[planet]))
+    
+for i in range(len(distances)):
+    print("The predicted orbital distance for", planets[i], "is", distances[i],"AU.")
+    
+I got the following output:
+The predicted orbital distance for Mercury is 0.24082135523613962 AU.
+The predicted orbital distance for Venus is 0.6151950718685831 AU.
+The predicted orbital distance for Mars is 1.8808213552361397 AU.
+The predicted orbital distance for Jupiter is 11.86261464750171 AU.
+The predicted orbital distance for Saturn is 29.501984941820673 AU.
+The predicted orbital distance for Uranus is 84.01683778234086 AU.
+The predicted orbital distance for Neptune is 164.7913210130048 AU.
+These numbers are very very different from the actual orbital distances, which is what has led me to believe I've done something wrong.
+Nevertheless, I persevere.
+To plot the actual and predicted distances, I chose to use an advanced plot since the scale of the y axis for the two data sets was different.
+I wrote the following code:
+x = planets
+fig = plt.figure(figsize=(12,12))
+ax1 = fig.add_subplot(1,1,1)
+ax2 = ax1.twinx()
+ax1.plot(x, distances, color ='blue', linestyle = '--')
+ax1.set_ylabel('Predicted Distances', color= 'blue', fontsize = 20)
+ax1.set_xlabel('Planets', fontsize = 20)
+ax1.tick_params( axis = "both", labelsize = 18, length = 7, direction = "in")
+
+y2 = actual_distances
+ax2.plot(x, y2, color = 'red', linestyle = '-.' )
+ax2.set_ylabel('Actual Distances', color = 'red', fontsize = 20)
+ax2.tick_params( axis = "both", labelsize = 18, length = 7, direction = "in")
+I'm not totally sure that I did this correctly so I'm going to ask for help on it.
+
+Problem 3:
+I made the following 3 arrays:
+x = np.linspace(12,46,100)
+y = ((np.sin((2*np.pi*x)/16))*(np.cos((2*np.pi*x)/16)))
+z = ((np.sin((2*np.pi*x)/6))*(np.cos((2*np.pi*x)/9)))
+
+	3a) I made the following plot:
+	    plt.figure( figsize = (8, 8 ) )
+	    plt.plot  ( x, y, color = 'red', linestyle = '-', label = 'Y') 
+	    plt.plot  ( x, z, color = 'blue', linestyle ='--', label = 'Z') 
+
+
+	    plt.xlabel( 'X'                 , fontsize = 30 )
+	    plt.ylabel( 'Y & Z ' , fontsize = 30 )
+	    plt.title( ' Y(x) and Z(x)', fontsize = 40 )
+
+	    plt.xlim( 20, 40)
+
+	    #x and y axis labels
+	    plt.yticks( np.arange( -1, 1.2, step = 0.5 ) ,fontsize=20 ) 
+	    plt.xticks( np.arange( 20, 41, 10 ) ,fontsize=20) 
+
+
+	    plt.tick_params(axis='both',which='major', length=5, width=2,direction='out')
+
+	    #legend
+	    plt.legend( fontsize = 20 )
+	    It matches the example almost exactly.
+
+	3b) To scan the arrays and print the elements of x and y where both y and z are positive, I did this:
+	print(x[np.where((z>0) & (y>0))])
+	print(y[np.where((z>0) & (y>0))])
+	
+	3c) To make the two 2d arrays, I wrote the following:
+	data = np.zeros((len(x),len(y)))
+	data2 = np.zeros((len(x),len(y)))
+	I wasn't sure if this was right, since these are the exact same array but with different variable names.
+
+*****OUT: March 14 19:05:46 EST 2022
+
+*****IN: March 14 21:26:39 EST 2022
+
+START HW8
+
+Problem 1: 
+I made a new folder named hw8_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw8_arianamihandoost
+I then opened jupyter notebook using the miniconda command prompt.
+I made a new python 3 jupyter notebook titled hw8_arianamihandoost at Desktop/classes/phz3150/myLocalPhzFolder/homework/hw8_arianamihandoost/hw8_arianamihandoost
+I wrote my name, date, and assignment number at the top using comments.
+
+Problem 2:
+I first copied the problem down in a markdown cell.
+I then made a new cell and started off with print("Problem 2:")
+I made a new hw8_support_funct.py file under Desktop/classes/phz3150/myLocalPhzFolder/homework/hw8_arianamihandoost/hw8_support_funct.py
+I wrote the following code for the function:
+def kepler_3rd(period):
+    """Takes as input the orbital period of a planet in years and returns the orbital distance of a 
+planet to the Sun, using the orbital information of Earth.
+    Input: period[years]
+    Output: orbital distance[meters]"""
+    import math
+    P1 = 365.25 #orbital period of earth in days
+    a1 = 1 #orbital distance of earth in AU
+    P2 = period
+    
+    a2 = math.sqrt((((a1)**3)*((P2)**2))/((P1)**2))
+    
+    return a2
+I suspect my math is wrong for this function somewhere so I'll have to ask for help on that, but for now I'll proceed.
+I imported the function into my main hw file using from hw8_support_funct import kepler_3rd
+I then wrote the following code to call upon the function for each planet's orbital period:
+planets = ["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"]
+periods = [87.96, 224.7, 686.97, 4332.82, 10775.6, 30687.15, 60190.03]
+distances = []
+actual_distances = [0.4,0.7, 1.524, 5.2, 9.6, 19.2, 30.1]
+
+for planet in range(len(planets)):
+    distances.append(kepler_3rd(periods[planet]))
+    
+for i in range(len(distances)):
+    print("The predicted orbital distance for", planets[i], "is", distances[i],"AU.")
+    
+I got the following output:
+The predicted orbital distance for Mercury is 0.24082135523613962 AU.
+The predicted orbital distance for Venus is 0.6151950718685831 AU.
+The predicted orbital distance for Mars is 1.8808213552361397 AU.
+The predicted orbital distance for Jupiter is 11.86261464750171 AU.
+The predicted orbital distance for Saturn is 29.501984941820673 AU.
+The predicted orbital distance for Uranus is 84.01683778234086 AU.
+The predicted orbital distance for Neptune is 164.7913210130048 AU.
+These numbers are very very different from the actual orbital distances, which is what has led me to believe I've done something wrong.
+Nevertheless, I persevere.
+To plot the actual and predicted distances, I chose to use an advanced plot since the scale of the y axis for the two data sets was different.
+I wrote the following code:
+x = planets
+fig = plt.figure(figsize=(12,12))
+ax1 = fig.add_subplot(1,1,1)
+ax2 = ax1.twinx()
+ax1.plot(x, distances, color ='blue', linestyle = '--')
+ax1.set_ylabel('Predicted Distances', color= 'blue', fontsize = 20)
+ax1.set_xlabel('Planets', fontsize = 20)
+ax1.tick_params( axis = "both", labelsize = 18, length = 7, direction = "in")
+
+y2 = actual_distances
+ax2.plot(x, y2, color = 'red', linestyle = '-.' )
+ax2.set_ylabel('Actual Distances', color = 'red', fontsize = 20)
+ax2.tick_params( axis = "both", labelsize = 18, length = 7, direction = "in")
+I'm not totally sure that I did this correctly so I'm going to ask for help on it.
+
+Problem 3:
+I made the following 3 arrays:
+x = np.linspace(12,46,100)
+y = ((np.sin((2*np.pi*x)/16))*(np.cos((2*np.pi*x)/16)))
+z = ((np.sin((2*np.pi*x)/6))*(np.cos((2*np.pi*x)/9)))
+
+	3a) I made the following plot:
+	    plt.figure( figsize = (8, 8 ) )
+	    plt.plot  ( x, y, color = 'red', linestyle = '-', label = 'Y') 
+	    plt.plot  ( x, z, color = 'blue', linestyle ='--', label = 'Z') 
+
+
+	    plt.xlabel( 'X'                 , fontsize = 30 )
+	    plt.ylabel( 'Y & Z ' , fontsize = 30 )
+	    plt.title( ' Y(x) and Z(x)', fontsize = 40 )
+
+	    plt.xlim( 20, 40)
+
+	    #x and y axis labels
+	    plt.yticks( np.arange( -1, 1.2, step = 0.5 ) ,fontsize=20 ) 
+	    plt.xticks( np.arange( 20, 41, 10 ) ,fontsize=20) 
+
+
+	    plt.tick_params(axis='both',which='major', length=5, width=2,direction='out')
+
+	    #legend
+	    plt.legend( fontsize = 20 )
+	    It matches the example almost exactly.
+
+	3b) To scan the arrays and print the elements of x and y where both y and z are positive, I did this:
+	print(x[np.where((z>0) & (y>0))])
+	print(y[np.where((z>0) & (y>0))])
+	
+	3c) To make the two 2d arrays, I wrote the following:
+	data = np.zeros((len(x),len(y)))
+	data2 = np.zeros((len(x),len(y)))
+	I wasn't sure if this was right, since these are the exact same array but with different variable names.
+
+	3d) To populate the empty arrays, I followed a nested for loop example from class:
+	for i in range(len(data[0,:])):
+    		for j in range(len(data[0,:])):
+        		data[i,j] = y[i]*z[j]  #data[0,0] = , data[0,1]= , data[0,2]= ... until it reaches the end of j and i changes to 1
+        		data2[i,j] = y[i]/z[j]
+	3e) To print data where y is positive and less than .4, I wrote this:
+	print(z[np.where((y > 0) & (y < 0.4))])
+	To print data where  y is positive and less than 0.2 in the x dimension and where z is negative and larger than -0.16 in the y dimension, I wrote this:
+	print(data[np.where((y > 0) & (y < 0.2)), np.where((z < 0) & (z > -0.16))])
+	
+	3f) To transpose the array data, I use the .T function:
+	datatr = data.T
+
+	3g) To create my data plot, I wrote the following code:
+	plt.figure( figsize = (8, 8 ) )
+	plt.scatter( datatr[:,2], data2[:,42], color = 'blue', marker = 'D') 
+
+	plt.xlabel( 'Y' , fontsize = 30 )
+	plt.ylabel( 'Z ' , fontsize = 30 )
+	plt.title( 'datatr column 2 vs. data2 column 42', fontsize = 20 )
+
+	#x and y axis labels
+	plt.yticks( np.arange( -1.25, 1.3, 0.5 ) ,fontsize=20 ) 
+	plt.xticks( np.arange( -1.0, 1.1, 0.5 ) ,fontsize=20) 
+
+	plt.tick_params(axis='both',which='major', length=5, width=2,direction='out')
+	
+	The output was pretty much the same as the example.
+	
+*****OUT: March 14 23:41:58 EST 2022
+
+*****IN: March 16 21:16:32 EST 2022
+
+START HW8
+
+Problem 1: 
+I made a new folder named hw8_arianamihandoost under my homework folder at C:\Users\starr\Desktop\classes\phz3150\myLocalPhzFolder\homework\hw8_arianamihandoost
+I then opened jupyter notebook using the miniconda command prompt.
+I made a new python 3 jupyter notebook titled hw8_arianamihandoost at Desktop/classes/phz3150/myLocalPhzFolder/homework/hw8_arianamihandoost/hw8_arianamihandoost
+I wrote my name, date, and assignment number at the top using comments.
+
+Problem 2:
+I first copied the problem down in a markdown cell.
+I then made a new cell and started off with print("Problem 2:")
+I made a new hw8_support_funct.py file under Desktop/classes/phz3150/myLocalPhzFolder/homework/hw8_arianamihandoost/hw8_support_funct.py
+I wrote the following code for the function:
+def kepler_3rd(period):
+    """Takes as input the orbital period of a planet in years and returns the orbital distance of a 
+planet to the Sun, using the orbital information of Earth.
+    Input: period[years]
+    Output: orbital distance[meters]"""
+    import math
+    P1 = 365.25 #orbital period of earth in days
+    a1 = 1 #orbital distance of earth in AU
+    P2 = period
+    
+    a2 = math.sqrt((((a1)**3)*((P2)**2))/((P1)**2))
+    
+    return a2
+I suspect my math is wrong for this function somewhere so I'll have to ask for help on that, but for now I'll proceed.
+I imported the function into my main hw file using from hw8_support_funct import kepler_3rd
+I then wrote the following code to call upon the function for each planet's orbital period:
+planets = ["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"]
+periods = [87.96, 224.7, 686.97, 4332.82, 10775.6, 30687.15, 60190.03]
+distances = []
+actual_distances = [0.4,0.7, 1.524, 5.2, 9.6, 19.2, 30.1]
+
+for planet in range(len(planets)):
+    distances.append(kepler_3rd(periods[planet]))
+    
+for i in range(len(distances)):
+    print("The predicted orbital distance for", planets[i], "is", distances[i],"AU.")
+    
+I got the following output:
+The predicted orbital distance for Mercury is 0.24082135523613962 AU.
+The predicted orbital distance for Venus is 0.6151950718685831 AU.
+The predicted orbital distance for Mars is 1.8808213552361397 AU.
+The predicted orbital distance for Jupiter is 11.86261464750171 AU.
+The predicted orbital distance for Saturn is 29.501984941820673 AU.
+The predicted orbital distance for Uranus is 84.01683778234086 AU.
+The predicted orbital distance for Neptune is 164.7913210130048 AU.
+These numbers are very very different from the actual orbital distances, which is what has led me to believe I've done something wrong.
+Nevertheless, I persevere.
+To plot the actual and predicted distances, I chose to use an advanced plot since the scale of the y axis for the two data sets was different.
+I wrote the following code:
+x = planets
+fig = plt.figure(figsize=(12,12))
+ax1 = fig.add_subplot(1,1,1)
+ax2 = ax1.twinx()
+ax1.plot(x, distances, color ='blue', linestyle = '--')
+ax1.set_ylabel('Predicted Distances', color= 'blue', fontsize = 20)
+ax1.set_xlabel('Planets', fontsize = 20)
+ax1.tick_params( axis = "both", labelsize = 18, length = 7, direction = "in")
+
+y2 = actual_distances
+ax2.plot(x, y2, color = 'red', linestyle = '-.' )
+ax2.set_ylabel('Actual Distances', color = 'red', fontsize = 20)
+ax2.tick_params( axis = "both", labelsize = 18, length = 7, direction = "in")
+I'm not totally sure that I did this correctly so I'm going to ask for help on it.
+
+Problem 3:
+I made the following 3 arrays:
+x = np.linspace(12,46,100)
+y = ((np.sin((2*np.pi*x)/16))*(np.cos((2*np.pi*x)/16)))
+z = ((np.sin((2*np.pi*x)/6))*(np.cos((2*np.pi*x)/9)))
+
+	3a) I made the following plot:
+	    plt.figure( figsize = (8, 8 ) )
+	    plt.plot  ( x, y, color = 'red', linestyle = '-', label = 'Y') 
+	    plt.plot  ( x, z, color = 'blue', linestyle ='--', label = 'Z') 
+
+
+	    plt.xlabel( 'X'                 , fontsize = 30 )
+	    plt.ylabel( 'Y & Z ' , fontsize = 30 )
+	    plt.title( ' Y(x) and Z(x)', fontsize = 40 )
+
+	    plt.xlim( 20, 40)
+
+	    #x and y axis labels
+	    plt.yticks( np.arange( -1, 1.2, step = 0.5 ) ,fontsize=20 ) 
+	    plt.xticks( np.arange( 20, 41, 10 ) ,fontsize=20) 
+
+
+	    plt.tick_params(axis='both',which='major', length=5, width=2,direction='out')
+
+	    #legend
+	    plt.legend( fontsize = 20 )
+	    It matches the example almost exactly.
+
+	3b) To scan the arrays and print the elements of x and y where both y and z are positive, I did this:
+	print(x[np.where((z>0) & (y>0))])
+	print(y[np.where((z>0) & (y>0))])
+	
+	3c) To make the two 2d arrays, I wrote the following:
+	data = np.zeros((len(x),len(y)))
+	data2 = np.zeros((len(x),len(y)))
+	I wasn't sure if this was right, since these are the exact same array but with different variable names.
+
+	3d) To populate the empty arrays, I followed a nested for loop example from class:
+	for i in range(len(data[0,:])):
+    		for j in range(len(data[0,:])):
+        		data[i,j] = y[i]*z[j]  #data[0,0] = , data[0,1]= , data[0,2]= ... until it reaches the end of j and i changes to 1
+        		data2[i,j] = y[i]/z[j]
+	3e) To print data where y is positive and less than .4, I wrote this:
+	print(z[np.where((y > 0) & (y < 0.4))])
+	To print data where  y is positive and less than 0.2 in the x dimension and where z is negative and larger than -0.16 in the y dimension, I wrote this:
+	print(data[np.where((y > 0) & (y < 0.2)), np.where((z < 0) & (z > -0.16))])
+	
+	3f) To transpose the array data, I use the .T function:
+	datatr = data.T
+
+	3g) To create my data plot, I wrote the following code:
+	plt.figure( figsize = (8, 8 ) )
+	plt.scatter( datatr[:,2], data2[:,42], color = 'blue', marker = 'D') 
+
+	plt.xlabel( 'Y' , fontsize = 30 )
+	plt.ylabel( 'Z ' , fontsize = 30 )
+	plt.title( 'datatr column 2 vs. data2 column 42', fontsize = 20 )
+
+	#x and y axis labels
+	plt.yticks( np.arange( -1.25, 1.3, 0.5 ) ,fontsize=20 ) 
+	plt.xticks( np.arange( -1.0, 1.1, 0.5 ) ,fontsize=20) 
+
+	plt.tick_params(axis='both',which='major', length=5, width=2,direction='out')
+	
+	The output was pretty much the same as the example.
+
+Problem 4:
+I had a really hard time understanding this question, and had to go to office hours for help.
+This was the code I wrote for the function:
+def piston(V, P0, V0, T0, gamma):
+    """Takes an array of N volumes, initial (P; V; T) values, and γ(aka gamma). The function should then calculate the pressures for the piston volumes in V, using the adiabatic law. Then, the function should calculate the temperatures using the ideal gas law. The function should return an (N, 3) array containing (P; V; T) values.
+    Input: Volume[L], Initial pressure[atm], Initial Volume[L], Initial Temperature[K], gamma
+    Output: (N, 3) array containing (P; V; T) values"""
+    #V is an array
+    import numpy as np
+    
+    c1 = (P0*V0)/T0
+    c2 = (P0*V0)**gamma
+    
+    a = np.array([])
+    
+    for i in range(len(V)):
+        P = P0*(V0/V[i])**gamma
+        T = (V[i]*P)/c1
+        a = np.append(a, [P, V[i], T])
+    a = a.reshape(np.shape(V)[0], 3)
+    return a
+
+I used the constant c1 to be able to find T, and a formula that was explained by the TA to find P.
+I then appended P, V[i], and T to an empty array for each value in the array V.
+After all these values were appended, I reshaped the array to fit the (N,3) specification.
+In my main jupyter notebook, I wrote this code:
+from hw8_support_funct import piston
+import numpy as np
+
+V = np.linspace(1,0.1,40)
+P0 = 1
+T0 = 300
+V0 = 1
+gamma = 1.4
+
+#constant = 1/300
+#final array should be 40 rows, 3 columns
+
+array1 = piston(V,P0,V0,T0,gamma)
+print(array1)
+This called a 40x3 array with pressure, volume, and temperature values.
+
+4b)
+To plot the 3d array, I wrote the following code:
+from mpl_toolkits.mplot3d import Axes3D
+
+fig = plt.figure( figsize = ( 10, 10 ) )
+#ax = fig.gca(projection='3d')
+#ax = fig.add_subplot(111, projection='3d')
+
+#check if right somehow
+print(type((array1[:,0])))
+x = array1[:,0]
+y = array1[:,1]
+z = array1[:,2]
+ax = plt.axes(projection='3d')
+ax.plot(x,y,z, label = '(P;V;T) triples', color = 'red')
+ax.set_title('(P;V;T) triples')
+ax.set_xlabel('Pressures')
+ax.set_ylabel('Volumes')
+ax.set_zlabel('Temperatures')
+plt.savefig('hw8_arianamihandoost_prob4b')
+This printed a 3d array that looked kind of like a piece of string.
+
+Problem 5:
+To make the zip file, I will first copy my finished log into my hw8_arianamihandoost folder, then right click the folder and send to zipped folder.
+I will then cut this zip folder and paste it into my handins folder, from which I'll turn it in. 
+I'll also open the GitHub desktop app and commit my changes using the commit message "finished hw8" before pushing it to origin.
+
+*****OUT: March 16 21:58:18 EST 2022

@@ -1,0 +1,179 @@
+Ariana Mihandoost
+
+Log for PHZ 3150, Spring 2022
+
+*****IN: Tues Jan 11 13:52:40 EST 2022
+
+Made a directory for the class here:
+
+C:\Users\starr\Desktop\classes\phz3150
+
+Opened Notepad, started this log, saved as:
+
+C:\Users\starr\Desktop\classes\phz3150\0-phz3150-arianamihandoost.txt
+
+Made a directory for handins here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin
+
+Made a directory for homework 1 here:
+
+C:\Users\starr\Desktop\classes\phz3150\handin\hw1_arianamihandoost
+
+Copied and pasted hw1-survey.txt from webcourses:
+
+UCF Physics PHZ 3150: Introduction to Numerical Computing
+
+           Name: Ariana Mihandoost
+          Email: ari.mi@knights.ucf.edu
+	  Phone: (407)782-8302
+          Major: Photonics/Optics
+           Year: First year
+             ID: 5016314
+
+How did you hear about this course?
+
+   The photonics flowchart listed this course as an alternative to engineering analysis.
+
+Do you have a laptop you can bring to class, install software on, etc.?
+
+   Yes.
+
+What operating system and version does it run?
+
+   Windows 10
+
+How much free disk space does it have?
+
+   858 Gb
+
+What operating systems are you comfortable working in?
+
+   Windows.
+
+What computer classes have you taken, including high school,
+extracurricular, etc.?
+
+   I have taken Concepts in Computer Science which went over the basics of Python.
+
+Have you ever programmed a computer?
+
+   Yes.
+
+   In what language(s)? 
+      
+      Python.
+
+   Summarize your experience:
+      
+      It was mostly easy to grasp, but once we finished learning loops and began to dive into the more complicated aspects of lists/arrays I began to find it more difficult and struggled more.
+
+Have you taken statistics or probability?
+	
+   No.
+
+Why are you taking this course?
+
+   I believe that it is a valuable skill to be proficient in at least one coding language, and Python seems to be the easiest to grasp.
+
+Are there particular topics you hope to learn?
+
+   I would just like to learn how to speed up my work flow.
+
+If you have worked with scientific data or modeling before, briefly
+describe your experience:
+
+   I have not worked with scientific data or modeling before.
+
+Have you ever been involved with a science club or similar?  If so,
+describe:
+
+   I have not been involved with a science club.
+
+Made a new directory called books here:
+
+C:\Users\starr\Desktop\classes\books
+
+Went here:
+
+https://www.greenteapress.com/thinkpython/thinkpython.pdf
+
+Clicked the printer icon and saved as PDF here:
+
+C:\Users\starr\Desktop\classes\books\thinkpython.pdf
+
+*****OUT: Tues Jan 11 14:32:59
+
+*****IN: Wed Jan 19 12:52:50 EST 2022
+
+Made a new directory for homework 2 here:
+
+C:\Users\starr\Desktop\classes\phz3150\homework\homework2_arianamihandoost
+
+Problem 1a:
+
+I went to https://webcourses.ucf.edu/courses/1400233/files/folder/Handouts/Installation%20instructions to find the installation instructions.
+Based off the instructions, I went to https://conda.io/miniconda.html to download python vers. 3.7 with the 64-bit windows installer.
+Then, I opened the miniconda command prompt and started a python session by entering "python".
+I updated miniconda packages with the command "conda update --all".
+I installed the additional requested packages with the command "conda install numpy scipy ipython matplotlib".
+I then entered the command "conda install jupyter" to be able to run jupyter.
+I opened jupyter notebook and took a screenshot by pressing Fn+PrtSc
+I saved the screenshot to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_parta.png
+Next, I opened another miniconda command prompt and entered "jupyter --vers" to find the python version I was running.
+I took a screenshot using Fn+PrtSc and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_partapython
+
+Problem 1b:
+
+I went to https://git-scm.com/download/win and downloaded the 64-bit Git for Windows setup. I set the install path as C:\Program Files\Git
+I also went to https://desktop.github.com/ to download the github desktop app. I synced it with the classroom phz3150_classroom_structure by first selectingmy school email (ari.mi@knights.ucf.net) 
+and then clicking clone repository and pasting the url of the class repository, which was https://github.com/phz3150/phz3150_classroom_structure-ari-mi2002
+I took a screenshot using Fn+PrtSc and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1_partbgithub.png
+
+I then realized that I named the screenshot wrong, so I renamed it as C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1b_screenshot1.png
+
+*****OUT: Wed Jan 19 14:30:13 EST 2022
+
+*****IN: Wed Jan 19 14:58:41 EST 2022
+
+I realized that for Problem 1a, I took a screenshot of the wrong screen when trying to show my python version. I took a new screenshot of my jupyter notebook and saved it here:
+C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1a_screenshot2
+
+I also went back and fixed the naming convention for my first screenshot, which was of the home page of the jupyter notebook. I saved it here:
+C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob1a_screenshot1.png
+
+*****OUT: Wed Jan 19 15:17:13 EST 2022 
+
+*****IN: Wed Jan 19 15:34:08 EST 2022 
+
+Problem 2:
+
+An English sentence that has the correct syntax but incorrect tokens:
+Today$ I walked my dog%
+
+An English sentence that has incorrect syntax but correct tokens:
+walked, I Today dog my.
+
+The main feature of natural languages that prevents their use as programming languages is the fact that natural languages are ambiguous, redundant, and not literal.
+Ambiguity prevents natural languages from being programming languages because a sentence in a natural language can derive meaning from context clues and other non-verbal cues that make the meaning vary based on the instance in which its being said.
+Natural languages are redundant as a result of their ambiguity, meaning that certain points can be repeated in a way that would be unnecessary when programming.
+Natural languages are also not always literal, given that many phrases have double meanings such as idioms and metaphors. If you were to try to use an idiom in programming, the computer may not produce the results that were actually desired, since it can't understand the true meaning of the code.
+
+Problem 3:
+
+I went to the classroom files on Canvas, to HW1, and downloaded the hw1-survey.txt.
+I dragged this file into the location C:\Users\starr\Desktop\classes\phz3150\gitclassroomassignmentrepository\phz3150_classroom_structure-ari-mi2002\HW\HW1\hw1-survey.txt
+Then I went to the GitHub desktop app, viewed my changes, and committed the change to main.
+I then took a new screenshot of this, and saved it to this location C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob3_screenshot1.png
+
+*****OUT: Wed Jan 19 16:21:06 EST 2022
+
+*****IN:  Wed Jan 19 20:49:45 EST 2022
+
+I pushed the changes to origin, and went to the classroom directory in a browser and took a screenshot of the changes that were made.
+I saved it here: C:\Users\starr\Desktop\classes\phz3150\homework\hw2_arianamihandoost\hw2_arianamihandoost_prob3_screenshot2.png
+I then completed the hello world GitHub tutorial at https://guides.github.com/activities/hello-world/
+
+*****OUT: Wed Jan 19 21:50:00 EST 2022
+
+
